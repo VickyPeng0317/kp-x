@@ -1,24 +1,1313 @@
-<!doctype html>
-<html lang="zh-Hant">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>&#25136;&#39717;&#38464;&#34746;&#26597;&#35426;</title>
-<meta name="description" content="&#25136;&#39717;&#38464;&#34746;&#20195;&#34399;&#12289;&#21517;&#31281;&#12289;&#22266;&#37782;&#33287;&#36600;&#24515;&#26597;&#35426;&#24037;&#20855;">
+<!DOCTYPE html>
+<!-- saved from url=(0037)https://uxux11.github.io/funbox-line/ -->
+<html lang="zh-TW"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Funbox / 來玩聚 LINE 官方帳號一鍵抽獎</title>
 <style>
-:root{color-scheme:light;--ink:#171512;--muted:#6e6657;--panel:#fffdf4;--panel-strong:#fff5bd;--line:#24211b;--soft:rgba(23,21,18,.12);--yellow:#ffd943;--yellow-deep:#f4bd14;--red:#e84b45;--blue:#2d6cdf;--shadow:0 18px 45px rgba(37,30,10,.16);--radius:8px;font-family:Inter,"Noto Sans TC","Microsoft JhengHei",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:linear-gradient(135deg,rgba(255,217,67,.38) 0 18%,transparent 18% 100%),radial-gradient(circle at 8% 12%,rgba(232,75,69,.18),transparent 24rem),linear-gradient(180deg,#fff8cc 0%,#fffdf4 46%,#f8f3e6 100%);color:var(--ink)}button,input{font:inherit}.app-shell{width:min(1180px,calc(100% - 32px));margin:0 auto;padding:28px 0 44px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px}.brand{display:flex;align-items:center;gap:12px;min-width:0}.brand-mark{position:relative;display:grid;place-items:center;width:48px;height:48px;border:3px solid var(--line);border-radius:50%;background:var(--yellow);box-shadow:5px 5px 0 var(--line);flex:0 0 auto}.brand-mark:before{content:"";width:20px;height:28px;background:var(--line);clip-path:polygon(47% 0,100% 0,67% 38%,100% 38%,33% 100%,49% 53%,15% 53%)}h1{margin:0;font-size:clamp(1.45rem,3vw,2.6rem);line-height:1;letter-spacing:0}.brand p{margin:6px 0 0;color:var(--muted);font-weight:700;font-size:.95rem}.inventory-pill{border:2px solid var(--line);background:var(--panel);border-radius:999px;padding:9px 13px;font-weight:900;box-shadow:4px 4px 0 var(--line);white-space:nowrap}.search-panel{border:3px solid var(--line);border-radius:var(--radius);background:linear-gradient(180deg,var(--yellow),#ffe66a 58%,#fff7c9 100%);box-shadow:var(--shadow),7px 7px 0 var(--line);padding:18px;position:sticky;top:12px;z-index:10}.search-grid{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center}.search-input-wrap{position:relative}.search-input-wrap:before{content:"";position:absolute;left:18px;top:50%;width:12px;height:20px;transform:translateY(-50%);background:var(--yellow-deep);clip-path:polygon(45% 0,100% 0,66% 39%,100% 39%,25% 100%,44% 54%,0 54%);pointer-events:none}#searchInput{width:100%;min-height:56px;border:3px solid var(--line);border-radius:var(--radius);background:var(--panel);color:var(--ink);padding:0 52px;outline:0;font-size:1.05rem;font-weight:800;box-shadow:inset 0 -4px 0 rgba(244,189,20,.26)}#searchInput:focus{box-shadow:0 0 0 4px rgba(45,108,223,.18),inset 0 -4px 0 rgba(244,189,20,.26)}.clear-button{position:absolute;right:10px;top:50%;transform:translateY(-50%);width:36px;height:36px;border:2px solid var(--line);border-radius:50%;background:#fff;color:var(--line);font-size:1.1rem;font-weight:900;cursor:pointer}.clear-button:hover{background:#ffe1df}.mode-tabs{display:grid;grid-template-columns:repeat(4,minmax(72px,1fr));gap:8px}.mode-tab{min-height:48px;border:2px solid var(--line);border-radius:var(--radius);background:rgba(255,253,244,.8);color:var(--ink);padding:0 12px;font-weight:900;cursor:pointer;box-shadow:3px 3px 0 rgba(23,21,18,.85)}.mode-tab[aria-pressed=true]{background:var(--line);color:var(--yellow);transform:translate(2px,2px);box-shadow:1px 1px 0 rgba(23,21,18,.85)}.summary-row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:28px 0 14px}.status{font-size:1rem;font-weight:900}.hint{color:var(--muted);font-weight:700;text-align:right}.quick-filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.chip{border:2px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);padding:7px 11px;font-weight:900;cursor:pointer;box-shadow:2px 2px 0 var(--line)}.chip:hover{background:var(--panel-strong)}.results{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}.bey-card{border:2px solid var(--line);border-radius:var(--radius);background:rgba(255,253,244,.92);box-shadow:4px 4px 0 rgba(23,21,18,.9);padding:14px;display:grid;gap:12px;min-height:146px}.bey-card:hover{transform:translateY(-2px);box-shadow:5px 7px 0 rgba(23,21,18,.9)}.card-head{display:flex;justify-content:space-between;gap:10px;align-items:start}.code{display:inline-flex;align-items:center;min-height:30px;border:2px solid var(--line);border-radius:999px;background:var(--yellow);padding:3px 9px;font-size:.92rem;font-weight:950;white-space:nowrap}.name{margin:0;font-size:1.2rem;line-height:1.25;font-weight:950;overflow-wrap:anywhere}.specs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto}.spec{border:1px solid var(--soft);border-radius:var(--radius);background:#fff;padding:9px;min-width:0}.spec span{display:block;color:var(--muted);font-size:.76rem;font-weight:900;margin-bottom:3px}.spec strong{display:block;font-size:1.05rem;font-weight:950;min-height:1.25em;overflow-wrap:anywhere}.empty-state{border:3px dashed rgba(23,21,18,.34);border-radius:var(--radius);background:rgba(255,253,244,.72);padding:38px 18px;text-align:center;font-weight:900;color:var(--muted)}mark{background:var(--yellow);color:var(--ink);padding:0 2px;border-radius:3px}@media (min-width:920px){.results.compact{display:block;border:2px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:5px 5px 0 rgba(23,21,18,.9);background:var(--panel)}.results.compact .bey-card{grid-template-columns:180px 1fr 120px 100px;align-items:center;min-height:0;border:0;border-radius:0;box-shadow:none;border-bottom:1px solid var(--soft);padding:12px 16px}.results.compact .bey-card:hover{transform:none;box-shadow:none;background:#fff8d7}.results.compact .bey-card:last-child{border-bottom:0}.results.compact .card-head{display:contents}.results.compact .name{font-size:1.04rem}.results.compact .specs{display:contents}.results.compact .spec{border:0;background:transparent;padding:0}}@media (max-width:820px){.app-shell{width:min(100% - 22px,680px);padding-top:18px}.topbar{align-items:flex-start}.inventory-pill{display:none}.search-panel{position:static;padding:12px;box-shadow:var(--shadow),5px 5px 0 var(--line)}.search-grid{grid-template-columns:1fr}.mode-tabs{grid-template-columns:repeat(2,1fr)}.summary-row{align-items:flex-start;flex-direction:column;margin-top:22px}.hint{text-align:left}.results{grid-template-columns:1fr}.brand-mark{width:42px;height:42px;box-shadow:4px 4px 0 var(--line)}#searchInput{min-height:52px;font-size:1rem}}
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background-color: #f4f6f9; margin: 0; padding: 15px; color: #333; }
+        h1 { text-align: center; font-size: 20px; color: #1f497d; margin-bottom: 5px; }
+        p.subtitle { text-align: center; font-size: 13px; color: #666; margin-bottom: 20px; }
+        .filter-btn-group { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+        .filter-btn { padding: 8px 16px; border: none; background: #e0e0e0; border-radius: 20px; font-weight: bold; cursor: pointer; }
+        .filter-btn.active { background: #00c300; color: white; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; max-width: 1000px; margin: 0 auto; }
+        .card { background: white; border-radius: 12px; padding: 12px 16px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); display: flex; justify-content: space-between; align-items: center; }
+        .card-info { display: flex; flex-direction: column; }
+        .store-name { font-size: 15px; font-weight: bold; margin: 2px 0; color: #222; }
+        .line-id { font-size: 12px; color: #666; }
+        .add-btn { background-color: #00c300; color: white; text-decoration: none; font-weight: bold; padding: 8px 14px; border-radius: 8px; font-size: 13px; white-space: nowrap; transition: background 0.2s; }
+        .add-btn.clicked { background-color: #a0a0a0 !important; }
+
+    
+        .page-tabs { display:flex; justify-content:center; gap:10px; margin:8px auto 18px; flex-wrap:wrap; }
+        .page-tab { padding:9px 18px; border:0; border-radius:20px; background:#e0e0e0; font-weight:bold; cursor:pointer; }
+        .page-tab.active { background:#1f497d; color:white; }
+        .draw-filter-btn-group { display:flex; justify-content:center; gap:8px; flex-wrap:wrap; margin-bottom:20px; }
+        .draw-list { max-width:1000px; margin:0 auto; }
+        .draw-city { font-size:18px; font-weight:bold; color:#1f497d; margin:22px 0 10px; padding-bottom:6px; border-bottom:2px solid #1f497d; }
+        .draw-store { background:white; border-radius:12px; padding:14px 16px; margin-bottom:12px; box-shadow:0 2px 5px rgba(0,0,0,0.05); }
+        .draw-store-name { font-size:16px; font-weight:bold; color:#222; }
+        .draw-start { font-size:13px; color:#666; margin:5px 0 10px; }
+        .draw-item { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:7px 0; border-top:1px solid #eee; }
+        .draw-product { font-size:14px; }
+        .draw-link { background:#00c300; color:white; text-decoration:none; font-weight:bold; padding:6px 12px; border-radius:7px; font-size:12px; white-space:nowrap; }
+        .draw-link.not-started {
+    background-color: #d9d9d9 !important;
+    color: #999 !important;
+    border-color: #d0d0d0 !important;
+    cursor: not-allowed !important;
+    pointer-events: none !important;
+}
+
+.draw-link.clicked {
+            background-color: #a0a0a0 !important;
+            color: white !important;
+        }
+
+
+        .draw-main-title {
+            text-align: center;
+            font-size: 30px;
+            color: #1f497d;
+            margin: 8px 0 6px;
+            font-weight: 800;
+        }
+        .draw-reminder {
+            text-align: center;
+            font-size: 20px !important;
+            color: #d35400 !important;
+            font-weight: 700;
+            margin: 0 auto 20px !important;
+        }
+    
+/* ===== 連續抽選模式 V2 ===== */
+.continuous-draw-panel {
+    max-width: 720px;
+    margin: 18px auto 22px;
+    background: #fff;
+    border-radius: 14px;
+    padding: 16px;
+    box-shadow: 0 2px 6px rgba(0,0,0,.06);
+    text-align: center;
+}
+.continuous-draw-title {
+    font-size: 20px;
+    font-weight: 800;
+    color: #1f497d;
+    margin: 0 0 8px;
+}
+.continuous-draw-progress {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 5px;
+}
+.continuous-draw-store {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 4px;
+}
+.continuous-draw-product {
+    font-size: 21px;
+    font-weight: 800;
+    color: #222;
+    margin: 6px 0 14px;
+    word-break: break-word;
+}
+.continuous-draw-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+}
+.continuous-draw-open,
+.continuous-draw-next,
+.continuous-draw-skip {
+    border: 0;
+    border-radius: 9px;
+    padding: 11px 10px;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+}
+.continuous-draw-open {
+    grid-column: 1 / -1;
+    background: #00c300;
+    color: #fff;
+}
+.continuous-draw-next {
+    background: #1f497d;
+    color: #fff;
+}
+.continuous-draw-skip {
+    background: #e0e0e0;
+    color: #222;
+}
+.continuous-draw-open:active,
+.continuous-draw-next:active,
+.continuous-draw-skip:active {
+    transform: translateY(1px);
+}
+@media (max-width: 520px) {
+    .continuous-draw-panel {
+        padding: 14px;
+        margin-left: 2px;
+        margin-right: 2px;
+    }
+    .continuous-draw-product {
+        font-size: 19px;
+    }
+}
+
+    
+/* ===== Funbox 連續抽選模式 V4 ===== */
+.continuous-draw-panel{max-width:720px;margin:18px auto 22px;background:#fff;border-radius:14px;padding:16px;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+.continuous-draw-title{text-align:center;font-size:20px;font-weight:800;color:#1f497d;margin-bottom:10px}
+.continuous-draw-label{text-align:center;font-size:13px;color:#666;margin:8px 0 6px}
+.continuous-draw-scopes{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin-bottom:12px}
+.continuous-draw-scope{border:0;border-radius:999px;padding:8px 13px;background:#e5e5e5;color:#222;font-weight:700;cursor:pointer}
+.continuous-draw-scope.active{background:#00c300;color:#fff}
+.continuous-draw-progress{text-align:center;font-size:14px;color:#666;margin:8px 0 3px}
+.continuous-draw-store{text-align:center;font-size:14px;color:#666}
+.continuous-draw-product{text-align:center;font-size:21px;font-weight:800;color:#222;margin:6px 0 14px;word-break:break-word}
+.continuous-draw-open,.continuous-draw-next{width:100%;border:0;border-radius:9px;padding:12px 10px;font-size:15px;font-weight:800;cursor:pointer}
+.continuous-draw-open{background:#00c300;color:#fff;margin-bottom:9px}
+.continuous-draw-next{background:#1f497d;color:#fff}
+.continuous-draw-open:disabled,.continuous-draw-next:disabled{opacity:.45;cursor:not-allowed}
+@media(max-width:520px){.continuous-draw-panel{margin-left:2px;margin-right:2px;padding:14px}.continuous-draw-product{font-size:19px}.continuous-draw-scope{padding:7px 11px;font-size:13px}}
+
+
+/* ===== 連續抽選已完成狀態 ===== */
+.draw-item.quick-drawn .draw-link {
+    background: #d9d9d9 !important;
+    color: #999 !important;
+    border-color: #d0d0d0 !important;
+    text-align: center;
+}
+
+
+.continuous-draw-guide{
+    margin:10px 0 12px;
+    padding:10px 12px;
+    border-radius:9px;
+    background:#f5f5f5;
+    color:#444;
+    font-size:13px;
+    line-height:1.7;
+    text-align:left;
+}
+.continuous-draw-guide strong{
+    display:block;
+    margin-bottom:3px;
+    font-size:14px;
+    color:#222;
+}
+
+</style>
+<style>
+#missing-store-panel{
+  position:static;
+  width:100%; max-width:100%; margin:0 0 12px 0;
+  background:rgba(255,255,255,.97);
+  border:1px solid #d8d8d8; border-radius:12px;
+  box-shadow:0 4px 18px rgba(0,0,0,.16);
+  font-family:inherit;
+}
+#missing-store-panel summary{
+  cursor:pointer; list-style:none; padding:10px 12px;
+  font-weight:700; font-size:14px; color:#222;
+  display:flex; justify-content:space-between; align-items:center; gap:8px;
+}
+#missing-store-panel summary::-webkit-details-marker{display:none}
+#missing-store-panel .missing-count{
+  background:#ef4444; color:white; border-radius:999px;
+  padding:2px 8px; font-size:12px; white-space:nowrap;
+}
+#missing-store-panel .missing-store-list{
+  max-height:60vh; overflow:auto; border-top:1px solid #eee;
+  padding:8px 12px 10px; margin:0;
+}
+#missing-store-panel .missing-store-item{
+  padding:5px 0; border-bottom:1px dashed #eee;
+  font-size:13px; line-height:1.35;
+}
+#missing-store-panel .missing-store-item:last-child{border-bottom:0}
+#missing-store-panel .missing-note{
+  padding:0 12px 9px; font-size:12px; color:#666;
+}
+@media (max-width:700px){
+  #missing-store-panel{margin-bottom:10px}
+}
+</style><style>#inspect-element-top-layer * { all: unset; }</style>
+<style>
+/* ============================================================
+   皮卡丘主題（Pikachu Theme）— 覆蓋前面的舊樣式
+   ============================================================ */
+:root{
+  --pk-yellow:#FFCB05;
+  --pk-yellow-lt:#FFE873;
+  --pk-yellow-pale:#FFF8D6;
+  --pk-dark:#33302B;
+  --pk-red:#E3350D;
+  --pk-gray:#DDD9D2;
+  --pk-gray-tx:#8E887E;
+}
+
+body{
+  background:linear-gradient(180deg,#FFFBE8 0%, #FFF0AE 100%) fixed;
+  color:var(--pk-dark);
+  font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  padding:14px 12px 40px;
+}
+
+/* ---------- 主標題：黃底底線 + 兩邊閃電＋紅臉頰 ---------- */
+.draw-main-title{
+  position:relative;
+  width:fit-content;
+  max-width:100%;
+  margin:6px auto 10px;
+  padding:4px 46px 2px;
+  color:var(--pk-dark);
+  font-size:30px;
+  font-weight:900;
+  letter-spacing:1px;
+  background:linear-gradient(180deg,transparent 58%, var(--pk-yellow) 58%);
+}
+.draw-main-title::before{content:"⚡";position:absolute;left:6px;top:50%;transform:translateY(-50%);font-size:24px;}
+.draw-main-title::after{content:"⚡";position:absolute;right:6px;top:50%;transform:translateY(-50%);font-size:24px;}
+
+/* 紅臉頰裝飾（抽象圓點，非角色圖像） */
+.pk-cheeks{display:flex;justify-content:center;align-items:center;gap:64px;margin:0 0 12px;}
+.pk-cheeks span{
+  width:18px;height:18px;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%, #FF7A5C, var(--pk-red));
+  box-shadow:0 2px 0 rgba(0,0,0,.18);
+}
+
+h1,.draw-city,.continuous-draw-title{color:var(--pk-dark);}
+
+/* ---------- 使用說明 ---------- */
+.continuous-draw-guide{
+  max-width:720px;margin:0 auto 14px;
+  background:var(--pk-yellow-pale);
+  border:2px dashed var(--pk-dark);
+  border-radius:12px;
+  color:#4A443C;
+}
+.continuous-draw-guide strong{color:var(--pk-dark);}
+
+/* ---------- 縣市篩選按鈕 ---------- */
+.filter-btn,.page-tab{
+  background:#fff;
+  color:var(--pk-dark);
+  border:2px solid var(--pk-dark);
+  border-radius:999px;
+  padding:7px 15px;
+  font-weight:800;
+  box-shadow:0 2px 0 var(--pk-dark);
+  transition:transform .08s ease;
+}
+.filter-btn:active,.page-tab:active{transform:translateY(2px);box-shadow:0 0 0 var(--pk-dark);}
+.filter-btn.active,.page-tab.active{
+  background:linear-gradient(180deg,var(--pk-yellow-lt),var(--pk-yellow));
+  color:var(--pk-dark);
+}
+
+/* ---------- 門市卡片 ---------- */
+.draw-store,.card{
+  background:#fff;
+  border:3px solid var(--pk-dark);
+  border-radius:16px;
+  box-shadow:0 4px 0 var(--pk-dark);
+  margin-bottom:16px;
+}
+.draw-store-name,.store-name{color:var(--pk-dark);font-weight:900;}
+.draw-start{color:#7B746A;}
+.draw-item{border-top:1px dashed #E3DDD0;}
+.draw-product{color:#3A362F;font-weight:600;}
+
+/* ---------- 縣市標題 ---------- */
+.draw-city{
+  display:inline-block;
+  margin:26px 0 12px;
+  padding:6px 18px;
+  font-size:17px;
+  font-weight:900;
+  background:linear-gradient(180deg,var(--pk-yellow-lt),var(--pk-yellow));
+  border:3px solid var(--pk-dark);
+  border-bottom:3px solid var(--pk-dark);
+  border-radius:999px;
+  box-shadow:0 3px 0 var(--pk-dark);
+}
+.draw-city::before{content:"⚡ ";}
+
+/* ---------- 抑獎 / 加好友按鈕 ---------- */
+.draw-link,.add-btn{
+  background:linear-gradient(180deg,#FFE466,var(--pk-yellow));
+  color:var(--pk-dark)!important;
+  border:2px solid var(--pk-dark);
+  border-radius:9px;
+  box-shadow:0 2px 0 var(--pk-dark);
+  font-weight:900;
+  padding:7px 13px;
+}
+.draw-link:active,.add-btn:active{transform:translateY(2px);box-shadow:0 0 0 var(--pk-dark);}
+
+.draw-link.clicked,.add-btn.clicked,
+.draw-item.quick-drawn .draw-link{
+  background:var(--pk-gray)!important;
+  background-image:none!important;
+  color:var(--pk-gray-tx)!important;
+  border-color:#C4BEB4!important;
+  box-shadow:none!important;
+}
+.draw-link.not-started{
+  background:#EFEBE2!important;
+  background-image:none!important;
+  color:#A9A296!important;
+  border-color:#D8D2C6!important;
+  box-shadow:none!important;
+}
+.draw-item.quick-drawn .draw-product{color:#A9A296;text-decoration:line-through;}
+
+/* ---------- 連續抽選面板 ---------- */
+.continuous-draw-panel{
+  background:#fff;
+  border:3px solid var(--pk-dark);
+  border-radius:18px;
+  box-shadow:0 5px 0 var(--pk-dark);
+  padding:18px 16px;
+}
+.continuous-draw-title{font-size:19px;font-weight:900;}
+.continuous-draw-product{color:var(--pk-dark);}
+.continuous-draw-open{
+  background:linear-gradient(180deg,#FFE466,var(--pk-yellow))!important;
+  color:var(--pk-dark)!important;
+  border:2px solid var(--pk-dark)!important;
+  box-shadow:0 3px 0 var(--pk-dark);
+}
+.continuous-draw-next{
+  background:var(--pk-dark)!important;
+  color:var(--pk-yellow)!important;
+  border:2px solid var(--pk-dark)!important;
+  box-shadow:0 3px 0 #1B1916;
+}
+.continuous-draw-open:active,.continuous-draw-next:active{transform:translateY(2px);box-shadow:none;}
+.continuous-draw-open:disabled,.continuous-draw-next:disabled{
+  background:var(--pk-gray)!important;color:var(--pk-gray-tx)!important;
+  border-color:#C4BEB4!important;box-shadow:none!important;transform:none;
+}
+
+/* ============================================================
+   品項查詢區
+   ============================================================ */
+.pk-search-panel{
+  max-width:720px;margin:0 auto 18px;
+  background:#fff;
+  border:3px solid var(--pk-dark);
+  border-radius:18px;
+  box-shadow:0 5px 0 var(--pk-dark);
+  padding:14px 15px 12px;
+}
+.pk-search-title{font-size:16px;font-weight:900;color:var(--pk-dark);margin-bottom:9px;}
+.pk-search-row{display:flex;gap:8px;}
+.pk-search-input{
+  flex:1;min-width:0;
+  font-size:16px;font-family:inherit;
+  padding:10px 12px;
+  border:2px solid var(--pk-dark);
+  border-radius:10px;
+  background:var(--pk-yellow-pale);
+  color:var(--pk-dark);
+  outline:none;
+  -webkit-appearance:none;
+}
+.pk-search-input::placeholder{color:#B0A897;}
+.pk-search-input:focus{background:#fff;box-shadow:0 0 0 3px rgba(255,203,5,.55);}
+.pk-search-clear{
+  flex:0 0 auto;
+  padding:10px 14px;
+  font-size:14px;font-weight:900;font-family:inherit;
+  color:var(--pk-dark);
+  background:#fff;
+  border:2px solid var(--pk-dark);
+  border-radius:10px;
+  box-shadow:0 2px 0 var(--pk-dark);
+  cursor:pointer;
+}
+.pk-search-clear:active{transform:translateY(2px);box-shadow:none;}
+
+.pk-chip-row{display:flex;flex-wrap:wrap;gap:7px;margin-top:11px;}
+.pk-chip{
+  padding:7px 13px;
+  font-size:13px;font-weight:900;font-family:inherit;
+  color:var(--pk-dark);
+  background:#fff;
+  border:2px solid var(--pk-dark);
+  border-radius:999px;
+  box-shadow:0 2px 0 var(--pk-dark);
+  cursor:pointer;
+}
+.pk-chip:active{transform:translateY(2px);box-shadow:none;}
+.pk-chip.active{background:linear-gradient(180deg,var(--pk-yellow-lt),var(--pk-yellow));}
+
+.pk-search-result{
+  margin-top:11px;font-size:13px;font-weight:700;color:#7B746A;line-height:1.6;
+}
+.pk-search-result.empty{color:var(--pk-red);}
+.pk-search-result b{color:var(--pk-dark);font-size:15px;}
+
+.pk-no-result{
+  display:none;
+  max-width:720px;margin:0 auto;
+  padding:26px 16px;text-align:center;
+  font-size:15px;font-weight:800;color:#7B746A;
+  background:#fff;
+  border:3px dashed var(--pk-dark);
+  border-radius:16px;
+}
+.pk-no-result.show{display:block;}
+
+@media(max-width:520px){
+  .draw-main-title{font-size:23px;padding:4px 34px 2px;}
+  .draw-main-title::before,.draw-main-title::after{font-size:19px;}
+  .pk-cheeks{gap:46px;}
+  .pk-cheeks span{width:15px;height:15px;}
+  .pk-search-panel{padding:13px;}
+}
 </style>
 </head>
 <body>
-<main class="app-shell">
-<header class="topbar"><div class="brand"><div class="brand-mark" aria-hidden="true"></div><div><h1>&#25136;&#39717;&#38464;&#34746;&#26597;&#35426;</h1><p>BX / UX / CX &#38651;&#27683;&#36039;&#26009;&#24235;</p></div></div><div class="inventory-pill"><span id="totalCount">302</span> &#31558;&#36039;&#26009;</div></header>
-<section class="search-panel" aria-label="&#38464;&#34746;&#26597;&#35426;"><div class="search-grid"><div class="search-input-wrap"><input id="searchInput" type="search" autocomplete="off" placeholder="&#36664;&#20837; CX-18&#12289;5-70&#12289;NR&#12289;&#33109;&#40845;" aria-label="&#25628;&#23563;&#38364;&#37749;&#23383;"><button class="clear-button" id="clearButton" type="button" aria-label="&#28165;&#38500;&#25628;&#23563;">&times;</button></div><div class="mode-tabs" role="group" aria-label="&#26597;&#35426;&#27169;&#24335;"><button class="mode-tab" type="button" data-mode="code" aria-pressed="true">&#20195;&#34399;</button><button class="mode-tab" type="button" data-mode="name" aria-pressed="false">&#21517;&#31281;</button><button class="mode-tab" type="button" data-mode="ratchet" aria-pressed="false">&#22266;&#37782;</button><button class="mode-tab" type="button" data-mode="bit" aria-pressed="false">&#36600;&#24515;</button></div></div></section>
-<div class="summary-row"><div class="status" id="statusText"></div><div class="hint">&#20195;&#34399;&#33287;&#21517;&#31281;&#25903;&#25588;&#37096;&#20998;&#31526;&#21512;&#65307;&#22266;&#37782;&#33287;&#36600;&#24515;&#20778;&#20808;&#31934;&#28310;&#31526;&#21512;</div></div>
-<div class="quick-filters" id="quickFilters" aria-label="&#24555;&#36895;&#31621;&#36984;"></div><section class="results compact" id="results" aria-label="&#26597;&#35426;&#32080;&#26524;"></section>
-</main>
-<script id="beyblade-data" type="application/json">[{"code":"BXG-70","name":"迪卡狂怒","ratchet":"3-60","bit":"T"},{"code":"BXG-70","name":"迪卡","ratchet":"","bit":""},{"code":"BXG-57","name":"Eva至尊","ratchet":"0-70","bit":"E"},{"code":"BXG-57","name":"Eva勇氣","ratchet":"1-70","bit":"V"},{"code":"BXG-57","name":"Eva九尾","ratchet":"2-70","bit":"A"},{"code":"BXG-63","name":"榮耀戰神","ratchet":"","bit":"LF"},{"code":"BXC-??","name":"時鐘幻象","ratchet":"4-55","bit":"S"},{"code":"UX-21","name":"Hells Nether","ratchet":"","bit":"Z"},{"code":"UX-21","name":"Wyvern Hover","ratchet":"8-80","bit":"B"},{"code":"UX-21","name":"霜輝銀狼","ratchet":"9-70","bit":"R"},{"code":"BXG-49","name":"蒼龍神劍V2","ratchet":"3-60","bit":"F"},{"code":"BXH-??","name":"","ratchet":"","bit":"U"},{"code":"BXH-??","name":"","ratchet":"","bit":"W"},{"code":"BXH-??","name":"","ratchet":"","bit":"GB"},{"code":"UX-20","name":"榮耀戰神","ratchet":"","bit":"LF"},{"code":"BX-50-01","name":"天國日輪","ratchet":"0-80","bit":"DS"},{"code":"BX-50-02","name":"天國日輪","ratchet":"6-60","bit":"TP"},{"code":"BX-50-03","name":"衝擊龍神","ratchet":"7-55","bit":"FB"},{"code":"BX-50-04","name":"幽靈元魂","ratchet":"M-85","bit":"DS"},{"code":"BX-50-05","name":"銀狼烈焰","ratchet":"9-65","bit":"L"},{"code":"BX-50-06","name":"魔犬獵魂","ratchet":"0-80","bit":"WB"},{"code":"BXG-47","name":"暴風天馬","ratchet":"3-70","bit":"RA"},{"code":"BXH-23","name":"龍神勇氣","ratchet":"4-70","bit":"I"},{"code":"BXG-79","name":"黃蜂要塞","ratchet":"7-60","bit":"T"},{"code":"BXG-80","name":"海怪扭擺","ratchet":"3-70","bit":"O"},{"code":"BXG-81","name":"雄鹿戰角","ratchet":"2-60","bit":"D"},{"code":"CX-18-01","name":"腕龍鞭打","ratchet":"5-70","bit":"NR"},{"code":"CX-18-02","name":"腕龍鞭打","ratchet":"5-70","bit":"NR"},{"code":"CX-18-03","name":"腕龍鞭打","ratchet":"5-70","bit":"NR"},{"code":"BXG-54","name":"武士星劍","ratchet":"5-60","bit":"K"},{"code":"BXH-22","name":"邪神狂怒","ratchet":"4-55","bit":"Y"},{"code":"BXG-51","name":"蒼龍勇氣","ratchet":"6-60","bit":"V"},{"code":"BXC-13","name":"蒼龍至尊","ratchet":"2-70","bit":"K"},{"code":"BX-49","name":"蒼龍突擊","ratchet":"4-50","bit":"FF"},{"code":"BXH-25","name":"蒼龍突擊","ratchet":"4-50","bit":"FF"},{"code":"BXH-25","name":"蒼龍突擊","ratchet":"4-50","bit":"FF"},{"code":"BXH-25","name":"蒼龍突擊","ratchet":"4-50","bit":"FF"},{"code":"CX-17-01","name":"獨角極變","ratchet":"3-60","bit":"GU"},{"code":"CX-17-02","name":"獨角極變","ratchet":"1-80","bit":"GR"},{"code":"CX-17-03","name":"武士星劍","ratchet":"9-65","bit":"LO"},{"code":"CX-17-04","name":"惡魔戰鎚","ratchet":"3-85","bit":"GU"},{"code":"CX-17-05","name":"暴龍霸擊","ratchet":"3-60","bit":"N"},{"code":"CX-17-06","name":"赫燃天鳳","ratchet":"7-80","bit":"GU"},{"code":"BXG-61","name":"天蠍長矛","ratchet":"0-70","bit":"Z"},{"code":"UX-19","name":"子彈獅鷲","ratchet":"","bit":"H"},{"code":"BXA-06","name":"丘巴卡","ratchet":"4-80","bit":"LF"},{"code":"BXA-06","name":"風暴兵","ratchet":"5-70","bit":"B"},{"code":"BXA-05","name":"歐比王","ratchet":"4-60","bit":"P"},{"code":"BXA-05","name":"葛里維斯將軍","ratchet":"3-80","bit":"HN"},{"code":"BXA-04","name":"終極蜘蛛人","ratchet":"1-60","bit":"GN"},{"code":"BXA-04","name":"綠惡魔","ratchet":"9-80","bit":"HT"},{"code":"BXA-03","name":"美國隊長","ratchet":"4-70","bit":"GB"},{"code":"BXA-03","name":"紅浩克","ratchet":"1-80","bit":"R"},{"code":"BXC-19","name":"龍王閃擊","ratchet":"1-50","bit":"I"},{"code":"BXG-21","name":"暴風巨神","ratchet":"2-70","bit":"M"},{"code":"CX-16","name":"龍王閃擊","ratchet":"1-50","bit":"I"},{"code":"CX-15","name":"邪神狂怒","ratchet":"4-55","bit":"Y"},{"code":"CX-14","name":"騎士堡壘","ratchet":"8-70","bit":"GN"},{"code":"CX-13","name":"龍王閃擊","ratchet":"1-50","bit":"I"},{"code":"BXG-??","name":"蒼龍利刃","ratchet":"4-60","bit":"R"},{"code":"BXG-??","name":"蒼龍利刃","ratchet":"4-60","bit":"R"},{"code":"BXG-??","name":"獨角刺心","ratchet":"5-60","bit":"GP"},{"code":"BXG-??","name":"騎士長槍","ratchet":"4-80","bit":"HN"},{"code":"BXG-??","name":"飛龍旋翼","ratchet":"5-80","bit":"GB"},{"code":"BXG-53","name":"蒼穹龍騎士","ratchet":"9-60","bit":"F"},{"code":"BXG-52","name":"蒼龍神劍","ratchet":"1-60","bit":"V"},{"code":"BXG-56","name":"巨鯨怒濤","ratchet":"1-80","bit":"GF"},{"code":"BXG-24","name":"空力天馬","ratchet":"3-70","bit":"A"},{"code":"BXC-18","name":"蒼龍神劍","ratchet":"","bit":""},{"code":"BX-48-01","name":"蒼穹龍騎士","ratchet":"9-80","bit":"F"},{"code":"BX-48-02","name":"鮫鯊鋒鰭","ratchet":"4-70","bit":"E"},{"code":"BX-48-03","name":"猛獁獠牙","ratchet":"7-60","bit":"S"},{"code":"BX-48-04","name":"惡魔紅鐮","ratchet":"3-85","bit":"GB"},{"code":"BX-48-05","name":"蒼龍爆刃","ratchet":"2-80","bit":"Q"},{"code":"BXC-12","name":"武士星劍","ratchet":"2-70","bit":"L"},{"code":"CX-12","name":"鳳凰閃焰","ratchet":"9-80","bit":"WW"},{"code":"BXH-21","name":"","ratchet":"","bit":"V"},{"code":"BXH-21","name":"","ratchet":"","bit":"D"},{"code":"BXH-21","name":"","ratchet":"","bit":"O"},{"code":"BXG-22","name":"龍騎士S","ratchet":"4-60","bit":"RA"},{"code":"UX-18-01","name":"古屍詛咒","ratchet":"7-55","bit":"W"},{"code":"UX-18-02","name":"古屍詛咒","ratchet":"4-60","bit":"C"},{"code":"UX-18-03","name":"天馬九尾","ratchet":"3-85","bit":"W"},{"code":"UX-18-04","name":"焰神勇氣","ratchet":"9-70","bit":"TP"},{"code":"UX-18-05","name":"蒼龍利刃","ratchet":"7-55","bit":"G"},{"code":"UX-18-06","name":"皓戰猛虎","ratchet":"4-80","bit":"LR"},{"code":"UX-17","name":"隕星龍騎士","ratchet":"3-70","bit":"J"},{"code":"BXG-55","name":"鮫鯊鋒鰭","ratchet":"2-60","bit":"GP"},{"code":"BXG-50","name":"","ratchet":"","bit":"F"},{"code":"BXG-50","name":"","ratchet":"","bit":"T"},{"code":"BXG-50","name":"","ratchet":"","bit":"B"},{"code":"BXG-50","name":"","ratchet":"","bit":"N"},{"code":"BXC-15","name":"Orochi Cluster","ratchet":"6-60","bit":"LF"},{"code":"BXG-38","name":"雄獅獠牙","ratchet":"4-60","bit":"A"},{"code":"BXH-20","name":"","ratchet":"","bit":"P"},{"code":"CX-11","name":"帝皇威能","ratchet":"","bit":"OP"},{"code":"CX-11","name":"魔像奇岩","ratchet":"M-85","bit":"HN"},{"code":"CX-11","name":"鮫鯊撕裂","ratchet":"5-60","bit":"FB"},{"code":"CX-10","name":"銀狼狩獵","ratchet":"0-60","bit":"DB"},{"code":"BXG-39","name":"Wyvern Hover","ratchet":"2-80","bit":"GN"},{"code":"BXG-39","name":"Wyvern Hover","ratchet":"2-80","bit":"GN"},{"code":"UX-16-01","name":"時鐘幻象","ratchet":"9-65","bit":"B"},{"code":"UX-16-02","name":"時鐘幻象","ratchet":"9-65","bit":"B"},{"code":"UX-16-03","name":"時鐘幻象","ratchet":"9-65","bit":"B"},{"code":"BX-46","name":"蒼穹龍神","ratchet":"9-60","bit":"R"},{"code":"BX-46","name":"戰羊阻截","ratchet":"7-70","bit":"T"},{"code":"CX-09","name":"焰神滅世","ratchet":"5-70","bit":"TK"},{"code":"UX-15","name":"鮫鯊狂鱗","ratchet":"4-50","bit":"UF"},{"code":"UX-15","name":"暴龍咆哮","ratchet":"1-70","bit":"L"},{"code":"UX-15","name":"惡魔勇氣","ratchet":"3-60","bit":"GF"},{"code":"BX-45","name":"武士魂斬","ratchet":"6-70","bit":"M"},{"code":"BXG-43","name":"魔導至尊","ratchet":"4-55","bit":"LO"},{"code":"BXG-45","name":"天馬爆擊","ratchet":"","bit":"TR"},{"code":"BXG-20","name":"巨岩雄獅","ratchet":"6-80","bit":"GN"},{"code":"BXG-41","name":"暴龍咆哮棘龍","ratchet":"3-85","bit":"A"},{"code":"BXG-41","name":"翼龍神翼翼龍","ratchet":"4-55","bit":"D"},{"code":"BXG-40","name":"暴龍霸擊暴龍","ratchet":"1-80","bit":"GB"},{"code":"BXG-40","name":"滄龍","ratchet":"9-60","bit":"U"},{"code":"CX-08-01","name":"魔犬烈焰","ratchet":"5-80","bit":"WB"},{"code":"CX-08-02","name":"巨鯨烈焰","ratchet":"3-85","bit":"HT"},{"code":"CX-08-03","name":"魔犬幽冥","ratchet":"1-60","bit":"F"},{"code":"CX-08-04","name":"蒼龍爆刃","ratchet":"5-80","bit":"MN"},{"code":"CX-08-05","name":"玄冥戰甲","ratchet":"7-70","bit":"WB"},{"code":"CX-08-06","name":"蒼穹龍騎士","ratchet":"4-55","bit":"WB"},{"code":"CX-07","name":"天馬爆擊","ratchet":"","bit":"TR"},{"code":"BXG-42","name":"騎士圓甲","ratchet":"3-85","bit":"BS"},{"code":"BXH-14","name":"戰神伏特","ratchet":"4-70","bit":"V"},{"code":"BXC-14","name":"","ratchet":"","bit":""},{"code":"BX-44","name":"三角強襲","ratchet":"M-85","bit":"BS"},{"code":"CX-06-01","name":"極狐九尾","ratchet":"9-70","bit":"GR"},{"code":"CX-06-02","name":"極狐九尾","ratchet":"0-80","bit":"DB"},{"code":"CX-06-03","name":"極狐九尾","ratchet":"2-60","bit":"U"},{"code":"BXC-11","name":"Samurai Steel","ratchet":"5-70","bit":"GF"},{"code":"BXG-37","name":"金剛王","ratchet":"3-60","bit":"F"},{"code":"BXG-37","name":"天王星","ratchet":"3-80","bit":"N"},{"code":"BXG-36","name":"柯博文","ratchet":"4-60","bit":"P"},{"code":"BXG-36","name":"密卡登","ratchet":"4-80","bit":"B"},{"code":"BXH-16","name":"蒼龍勇氣","ratchet":"6-60","bit":"V"},{"code":"BXH-16","name":"蒼龍勇氣","ratchet":"6-60","bit":"V"},{"code":"BXH-16","name":"蒼龍勇氣","ratchet":"6-60","bit":"V"},{"code":"UX-14","name":"天蠍長矛","ratchet":"0-70","bit":"Z"},{"code":"BXG-34","name":"曼達洛人","ratchet":"3-60","bit":"F"},{"code":"BXG-34","name":"星區長吉迪恩","ratchet":"3-80","bit":"N"},{"code":"BXG-33","name":"路克天行者","ratchet":"4-80","bit":"B"},{"code":"BXG-33","name":"達斯維達","ratchet":"4-60","bit":"P"},{"code":"BXG-30","name":"蜘蛛人","ratchet":"3-60","bit":"F"},{"code":"BXG-30","name":"猛毒","ratchet":"3-80","bit":"N"},{"code":"BXG-29","name":"鋼鐵人","ratchet":"4-80","bit":"B"},{"code":"BXG-29","name":"薩諾斯","ratchet":"4-60","bit":"P"},{"code":"CX-05-01","name":"惡魔獵魂","ratchet":"4-70","bit":"K"},{"code":"CX-05-02","name":"戰犀獵魂","ratchet":"4-55","bit":"D"},{"code":"CX-05-03","name":"惡魔至尊","ratchet":"3-85","bit":"O"},{"code":"CX-05-04","name":"雄獅巔峰","ratchet":"9-80","bit":"K"},{"code":"CX-05-05","name":"鳳凰尾翼","ratchet":"4-70","bit":"LF"},{"code":"CX-05-06","name":"巨鯨怒濤","ratchet":"7-60","bit":"K"},{"code":"BXH-15","name":"英仙幽冥","ratchet":"6-80","bit":"W"},{"code":"BXG-13","name":"神力聖劍","ratchet":"3-60","bit":"GF"},{"code":"CX-04","name":"英仙幽冥","ratchet":"6-80","bit":"W"},{"code":"CX-04","name":"蒼龍勇氣","ratchet":"6-60","bit":"V"},{"code":"CX-03","name":"英仙幽冥","ratchet":"6-80","bit":"W"},{"code":"CX-02","name":"魔導至尊","ratchet":"4-55","bit":"LO"},{"code":"CX-01","name":"蒼龍勇氣","ratchet":"6-60","bit":"V"},{"code":"BXH-17","name":"蒼龍","ratchet":"","bit":""},{"code":"BXG-12","name":"龍騎士S","ratchet":"4-60","bit":"RA"},{"code":"BXG-12","name":"暴風天馬","ratchet":"3-70","bit":"RA"},{"code":"BXG-12","name":"天翼戰神","ratchet":"2-60","bit":"RA"},{"code":"BXG-12","name":"蒼龍神劍","ratchet":"3-60","bit":"F"},{"code":"BXG-35","name":"鳳凰飛翼","ratchet":"9-60","bit":"LF"},{"code":"BXC-08","name":"鳳凰翔羽","ratchet":"","bit":""},{"code":"BX-39-01","name":"護城龍神","ratchet":"7-80","bit":"GP"},{"code":"BX-39-02","name":"護城龍神","ratchet":"5-70","bit":"O"},{"code":"BX-39-03","name":"護城龍神","ratchet":"3-60","bit":"D"},{"code":"UX-13","name":"魔像奇岩","ratchet":"1-60","bit":"UN"},{"code":"BXG-19","name":"惡魔戰鎚","ratchet":"3-70","bit":"H"},{"code":"BXG-18","name":"蒼龍爆刃","ratchet":"1-60","bit":"A"},{"code":"BXC-07","name":"Croco Crunch","ratchet":"2-60","bit":"Q"},{"code":"BXC-09","name":"蒼龍爆刃","ratchet":"1-60","bit":"A"},{"code":"BXG-11","name":"堅甲戰龜S","ratchet":"7-60","bit":"D"},{"code":"UX-12-01","name":"幽靈元魂","ratchet":"0-80","bit":"GB"},{"code":"UX-12-02","name":"幽靈元魂","ratchet":"4-60","bit":"H"},{"code":"UX-12-03","name":"忍者闇影","ratchet":"3-80","bit":"F"},{"code":"UX-12-04","name":"雄獅獵爪","ratchet":"0-80","bit":"E"},{"code":"UX-12-05","name":"鳳凰翔羽","ratchet":"2-60","bit":"N"},{"code":"UX-12-06","name":"飛龍旋翼","ratchet":"0-80","bit":"C"},{"code":"UX-11","name":"衝擊龍神","ratchet":"9-60","bit":"LR"},{"code":"BXG-32","name":"猛獁獠牙","ratchet":"2-80","bit":"E"},{"code":"BXG-31","name":"蒼龍爆刃","ratchet":"1-60","bit":"A"},{"code":"BXG-31","name":"蒼龍爆刃","ratchet":"1-60","bit":"A"},{"code":"BXG-31","name":"蒼龍爆刃","ratchet":"1-60","bit":"A"},{"code":"BXG-23","name":"蒼穹龍神","ratchet":"4-60","bit":"F"},{"code":"BXG-25","name":"蒼龍爆刃","ratchet":"3-70","bit":"N"},{"code":"BXG-25","name":"蒼龍利刃","ratchet":"9-60","bit":"LF"},{"code":"BXG-25","name":"蒼龍神劍","ratchet":"4-80","bit":"DB"},{"code":"BXG-16","name":"忍者刺刀","ratchet":"4-60","bit":"LF"},{"code":"UX-10","name":"騎士圓甲","ratchet":"3-85","bit":"BS"},{"code":"UX-10","name":"翼龍神翼","ratchet":"7-70","bit":"B"},{"code":"UX-10","name":"暴龍霸擊","ratchet":"1-60","bit":"RA"},{"code":"UX-10","name":"惡魔戰鎚","ratchet":"","bit":"P"},{"code":"UX-10","name":"","ratchet":"","bit":"MN"},{"code":"UX-10","name":"","ratchet":"","bit":"R"},{"code":"UX-09","name":"武士星劍","ratchet":"2-70","bit":"L"},{"code":"BX-38","name":"赫燃天鳳","ratchet":"4-70","bit":"TP"},{"code":"UX-08","name":"霜輝銀狼","ratchet":"3-80","bit":"FB"},{"code":"BX-37","name":"悍熊猛爪","ratchet":"5-60","bit":"F"},{"code":"BX-36-01","name":"巨鯨怒濤","ratchet":"5-80","bit":"E"},{"code":"BX-36-02","name":"巨鯨怒濤","ratchet":"4-70","bit":"HN"},{"code":"BX-36-03","name":"巨鯨怒濤","ratchet":"3-80","bit":"GB"},{"code":"BXG-07-01","name":"雷霆天龍強擊","ratchet":"1-60","bit":"F"},{"code":"BXG-07-02","name":"雷霆天龍連打","ratchet":"1-60","bit":"F"},{"code":"BXC-05","name":"鳳凰飛翼","ratchet":"9-80","bit":"DB"},{"code":"BXG-09","name":"蒼穹龍騎士","ratchet":"2-60","bit":"C"},{"code":"UX-07","name":"鳳凰尾翼","ratchet":"9-70","bit":"G"},{"code":"UX-07","name":"飛龍旋翼","ratchet":"2-60","bit":"S"},{"code":"UX-07","name":"幻神護甲","ratchet":"1-80","bit":"GF"},{"code":"UX-06","name":"雄獅巔峰","ratchet":"7-60","bit":"GN"},{"code":"BXG-15","name":"烈焰飛鳳S","ratchet":"3-80","bit":"T"},{"code":"BXG-14","name":"蒼龍利刃","ratchet":"2-80","bit":"GP"},{"code":"BXG-17","name":"","ratchet":"","bit":"F"},{"code":"BXG-17","name":"","ratchet":"","bit":"T"},{"code":"BXG-17","name":"","ratchet":"","bit":"B"},{"code":"BXG-17","name":"","ratchet":"","bit":"N"},{"code":"BXH-10","name":"空力天馬","ratchet":"3-70","bit":"A"},{"code":"BX-35-01","name":"玄冥戰甲","ratchet":"4-60","bit":"D"},{"code":"BX-35-02","name":"玄冥戰甲","ratchet":"9-80","bit":"B"},{"code":"BX-35-03","name":"獨角刺心","ratchet":"3-70","bit":"D"},{"code":"BX-35-04","name":"魔導神杖","ratchet":"1-60","bit":"R"},{"code":"BX-35-05","name":"鳳凰飛翼","ratchet":"5-80","bit":"H"},{"code":"BX-35-06","name":"王蛇鞭尾","ratchet":"5-70","bit":"D"},{"code":"BX-34","name":"蒼穹龍騎士","ratchet":"2-60","bit":"C"},{"code":"BX-33","name":"皓戰猛虎","ratchet":"3-60","bit":"U"},{"code":"BXC-03","name":"蒼龍神劍","ratchet":"","bit":""},{"code":"BXH-09","name":"魔導神杖","ratchet":"5-70","bit":"DB"},{"code":"UX-05-01","name":"忍者闇影","ratchet":"1-80","bit":"MN"},{"code":"UX-05-02","name":"忍者闇影","ratchet":"9-60","bit":"LF"},{"code":"UX-05-03","name":"忍者闇影","ratchet":"3-70","bit":"GP"},{"code":"BXG-08","name":"惡魔鎖鏈","ratchet":"5-60","bit":"HT"},{"code":"BX-31-01","name":"暴龍霸擊","ratchet":"4-70","bit":"Q"},{"code":"BX-31-02","name":"暴龍霸擊","ratchet":"3-60","bit":"S"},{"code":"BX-31-03","name":"惡魔鎖鏈","ratchet":"9-80","bit":"O"},{"code":"BX-31-04","name":"蒼龍利刃","ratchet":"4-70","bit":"P"},{"code":"BX-31-05","name":"鮫鯊鋒鰭","ratchet":"1-60","bit":"Q"},{"code":"BX-31-06","name":"戰犀號角","ratchet":"5-80","bit":"Q"},{"code":"BXG-04","name":"銀牙烈虎S","ratchet":"4-80","bit":"P"},{"code":"UX-04","name":"蒼龍爆刃","ratchet":"1-60","bit":"A"},{"code":"UX-04","name":"魔導神杖","ratchet":"5-70","bit":"DB"},{"code":"UX-03","name":"魔導神杖","ratchet":"5-70","bit":"DB"},{"code":"UX-02","name":"惡魔戰鎚","ratchet":"3-70","bit":"H"},{"code":"UX-01","name":"蒼龍爆刃","ratchet":"1-60","bit":"A"},{"code":"BXG-06","name":"鮫鯊鋒鰭","ratchet":"5-60","bit":"GF"},{"code":"BXG-05","name":"雄獅獵爪","ratchet":"5-60","bit":"P"},{"code":"BX-27-01","name":"幻神護甲","ratchet":"9-80","bit":"GN"},{"code":"BX-27-02","name":"幻神護甲","ratchet":"4-80","bit":"HT"},{"code":"BX-27-03","name":"幻神護甲","ratchet":"5-60","bit":"O"},{"code":"BXA-01","name":"蒼龍神劍","ratchet":"3-60","bit":"F"},{"code":"BX-26","name":"獨角刺心","ratchet":"5-60","bit":"GP"},{"code":"BXC-02","name":"惡魔紅鐮","ratchet":"3-80","bit":"F"},{"code":"BX-24-01","name":"飛龍旋翼","ratchet":"5-80","bit":"GB"},{"code":"BX-24-02","name":"飛龍旋翼","ratchet":"3-60","bit":"T"},{"code":"BX-24-03","name":"騎士長槍","ratchet":"4-60","bit":"GB"},{"code":"BX-24-04","name":"王蛇鞭尾","ratchet":"5-60","bit":"F"},{"code":"BX-24-05","name":"雄獅獵爪","ratchet":"3-80","bit":"HN"},{"code":"BX-24-06","name":"魔導幻箭","ratchet":"4-80","bit":"GB"},{"code":"BX-23","name":"鳳凰飛翼","ratchet":"9-60","bit":"GF"},{"code":"BXC-01","name":"鳳凰翔羽","ratchet":"","bit":""},{"code":"BXH-04","name":"蒼龍神劍","ratchet":"3-60","bit":"F"},{"code":"BXH-04","name":"蒼龍神劍","ratchet":"3-60","bit":"F"},{"code":"BXH-04","name":"蒼龍神劍","ratchet":"3-60","bit":"F"},{"code":"BX-22","name":"蒼龍神劍","ratchet":"3-60","bit":"F"},{"code":"BX-21","name":"惡魔鎖鏈","ratchet":"5-60","bit":"HT"},{"code":"BX-21","name":"騎士長槍","ratchet":"3-60","bit":"LF"},{"code":"BX-21","name":"魔導幻箭","ratchet":"4-80","bit":"N"},{"code":"BX-20","name":"蒼龍利刃","ratchet":"4-60","bit":"R"},{"code":"BX-20","name":"鮫鯊鋒鰭","ratchet":"3-80","bit":"F"},{"code":"BX-20","name":"騎士重盾","ratchet":"5-80","bit":"T"},{"code":"BX-19","name":"戰犀號角","ratchet":"3-80","bit":"S"},{"code":"BX-17","name":"蒼龍神劍","ratchet":"3-60","bit":"F"},{"code":"BX-17","name":"魔導幻箭","ratchet":"4-80","bit":"B"},{"code":"BX-16-01","name":"王蛇鞭尾","ratchet":"5-80","bit":"O"},{"code":"BX-16-02","name":"王蛇鞭尾","ratchet":"4-60","bit":"F"},{"code":"BX-16-03","name":"王蛇鞭尾","ratchet":"3-80","bit":"HN"},{"code":"BX-15","name":"雄獅獵爪","ratchet":"5-60","bit":"P"},{"code":"BXG-03","name":"惡魔紅鐮","ratchet":"4-60","bit":"T"},{"code":"BXH-01","name":"蒼穹龍神","ratchet":"4-60","bit":"F"},{"code":"BX-14-01","name":"鮫鯊鋒鰭","ratchet":"3-60","bit":"LF"},{"code":"BX-14-02","name":"鮫鯊鋒鰭","ratchet":"4-80","bit":"N"},{"code":"BX-14-03","name":"蒼龍神劍","ratchet":"3-80","bit":"B"},{"code":"BX-14-04","name":"惡魔紅鐮","ratchet":"4-80","bit":"LF"},{"code":"BX-14-05","name":"騎士重盾","ratchet":"4-60","bit":"LF"},{"code":"BX-14-06","name":"魔導幻箭","ratchet":"3-60","bit":"T"},{"code":"BX-13","name":"騎士長槍","ratchet":"4-80","bit":"HN"},{"code":"BXH-02","name":"騎士重盾","ratchet":"3-80","bit":"N"},{"code":"BXG-01","name":"烈焰飛鳳S","ratchet":"3-80","bit":"T"},{"code":"BX-08","name":"騎士重盾","ratchet":"4-80","bit":"T"},{"code":"BX-08","name":"魔導幻箭","ratchet":"4-60","bit":"N"},{"code":"BX-08","name":"惡魔紅鐮","ratchet":"3-80","bit":"B"},{"code":"BX-07","name":"蒼龍神劍","ratchet":"3-60","bit":"F"},{"code":"BX-06","name":"騎士重盾","ratchet":"3-80","bit":"N"},{"code":"BX-05","name":"魔導幻箭","ratchet":"4-80","bit":"B"},{"code":"BX-04","name":"騎士重盾","ratchet":"3-80","bit":"N"},{"code":"BX-03","name":"魔導幻箭","ratchet":"4-80","bit":"B"},{"code":"BX-02","name":"惡魔紅鐮","ratchet":"4-60","bit":"T"},{"code":"BX-01","name":"蒼龍神劍","ratchet":"3-60","bit":"F"}]</script>
+<h1 id="stores-title" style="display: none;">LINE 門市帳號一鍵快速加好友</h1>
+<p class="subtitle" id="stores-subtitle" style="display: none;">上方可直接依縣市篩選門市；點擊右側按鈕會開啟 LINE App 加好友（已點過會自動變灰色）</p>
+<div class="filter-btn-group" style="display: none;">
+<button class="filter-btn active" onclick="filterRegion(&#39;all&#39;, this)">全部 (77)</button>
+<button class="filter-btn" onclick="filterRegion(&#39;台北市&#39;, this)">台北市 (12)</button><button class="filter-btn" onclick="filterRegion(&#39;新北市&#39;, this)">新北市 (9)</button><button class="filter-btn" onclick="filterRegion(&#39;桃園市&#39;, this)">桃園市 (7)</button><button class="filter-btn" onclick="filterRegion(&#39;新竹市&#39;, this)">新竹市 (3)</button><button class="filter-btn" onclick="filterRegion(&#39;新竹縣&#39;, this)">新竹縣 (2)</button><button class="filter-btn" onclick="filterRegion(&#39;苗栗縣&#39;, this)">苗栗縣 (1)</button><button class="filter-btn" onclick="filterRegion(&#39;台中市&#39;, this)">台中市 (11)</button><button class="filter-btn" onclick="filterRegion(&#39;彰化縣&#39;, this)">彰化縣 (2)</button><button class="filter-btn" onclick="filterRegion(&#39;雲林縣&#39;, this)">雲林縣 (1)</button><button class="filter-btn" onclick="filterRegion(&#39;嘉義市&#39;, this)">嘉義市 (3)</button><button class="filter-btn" onclick="filterRegion(&#39;台南市&#39;, this)">台南市 (5)</button><button class="filter-btn" onclick="filterRegion(&#39;高雄市&#39;, this)">高雄市 (13)</button><button class="filter-btn" onclick="filterRegion(&#39;屏東縣&#39;, this)">屏東縣 (3)</button><button class="filter-btn" onclick="filterRegion(&#39;宜蘭縣&#39;, this)">宜蘭縣 (1)</button><button class="filter-btn" onclick="filterRegion(&#39;花蓮縣&#39;, this)">花蓮縣 (1)</button><button class="filter-btn" onclick="filterRegion(&#39;台東縣&#39;, this)">台東縣 (2)</button><button class="filter-btn" onclick="filterRegion(&#39;澎湖縣&#39;, this)">澎湖縣 (1)</button></div>
+<div class="grid" id="storeGrid" style="display: none;">
+<div class="card" data-region="台北市"><div class="card-info"><div class="store-name">台北地下街16號</div><span class="line-id">@453cqkyj</span></div><a class="add-btn" href="https://line.me/ti/p/~@453cqkyj" id="btn-453cqkyj" onclick="markVisited(&#39;453cqkyj&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="高雄市"><div class="card-info"><div class="store-name">新楠家樂福</div><span class="line-id">@022itqlw</span></div><a class="add-btn" href="https://line.me/ti/p/~@022itqlw" id="btn-022itqlw" onclick="markVisited(&#39;022itqlw&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台南市"><div class="card-info"><div class="store-name">台南新仁家樂福</div><span class="line-id">@162fxyom</span></div><a class="add-btn" href="https://line.me/ti/p/~@162fxyom" id="btn-162fxyom" onclick="markVisited(&#39;162fxyom&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="彰化縣"><div class="card-info"><div class="store-name">彰化家樂福</div><span class="line-id">@766sgllj</span></div><a class="add-btn" href="https://line.me/ti/p/~@766sgllj" id="btn-766sgllj" onclick="markVisited(&#39;766sgllj&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="彰化縣"><div class="card-info"><div class="store-name">員林大潤發</div><span class="line-id">@958tzuco</span></div><a class="add-btn" href="https://line.me/ti/p/~@958tzuco" id="btn-958tzuco" onclick="markVisited(&#39;958tzuco&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="雲林縣"><div class="card-info"><div class="store-name">斗六家樂福</div><span class="line-id">@rsp8657s</span></div><a class="add-btn" href="https://line.me/ti/p/~@rsp8657s" id="btn-rsp8657s" onclick="markVisited(&#39;rsp8657s&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="高雄市"><div class="card-info"><div class="store-name">鳳山家樂福</div><span class="line-id">@189yvcce</span></div><a class="add-btn" href="https://line.me/ti/p/~@189yvcce" id="btn-189yvcce" onclick="markVisited(&#39;189yvcce&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="高雄市"><div class="card-info"><div class="store-name">楠梓家樂福</div><span class="line-id">@241cmnww</span></div><a class="add-btn" href="https://line.me/ti/p/~@241cmnww" id="btn-241cmnww" onclick="markVisited(&#39;241cmnww&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="屏東縣"><div class="card-info"><div class="store-name">新屏家樂福</div><span class="line-id">@308oaews</span></div><a class="add-btn" href="https://line.me/ti/p/~@308oaews" id="btn-308oaews" onclick="markVisited(&#39;308oaews&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台北市"><div class="card-info"><div class="store-name">台北忠孝遠東SOGO</div><span class="line-id">@lcn7452p</span></div><a class="add-btn" href="https://line.me/ti/p/~@lcn7452p" id="btn-lcn7452p" onclick="markVisited(&#39;lcn7452p&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台北市"><div class="card-info"><div class="store-name">三越南西</div><span class="line-id">@626iceit</span></div><a class="add-btn" href="https://line.me/ti/p/~@626iceit" id="btn-626iceit" onclick="markVisited(&#39;626iceit&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台北市"><div class="card-info"><div class="store-name">三越站前</div><span class="line-id">@631ovgxp</span></div><a class="add-btn" href="https://line.me/ti/p/~@631ovgxp" id="btn-631ovgxp" onclick="markVisited(&#39;631ovgxp&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台北市"><div class="card-info"><div class="store-name">天母SOGO</div><span class="line-id">@377cbfue</span></div><a class="add-btn" href="https://line.me/ti/p/~@377cbfue" id="btn-377cbfue" onclick="markVisited(&#39;377cbfue&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台北市"><div class="card-info"><div class="store-name">高島屋百貨</div><span class="line-id">@xbm4599s</span></div><a class="add-btn" href="https://line.me/ti/p/~@xbm4599s" id="btn-xbm4599s" onclick="markVisited(&#39;xbm4599s&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="新北市"><div class="card-info"><div class="store-name">比漾廣場</div><span class="line-id">@ufq5307a</span></div><a class="add-btn" href="https://line.me/ti/p/~@ufq5307a" id="btn-ufq5307a" onclick="markVisited(&#39;ufq5307a&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="桃園市"><div class="card-info"><div class="store-name">桃園站前</div><span class="line-id">@fcm1241y</span></div><a class="add-btn" href="https://line.me/ti/p/~@fcm1241y" id="btn-fcm1241y" onclick="markVisited(&#39;fcm1241y&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="桃園市"><div class="card-info"><div class="store-name">桃園遠東</div><span class="line-id">@bix0595a</span></div><a class="add-btn" href="https://line.me/ti/p/~@bix0595a" id="btn-bix0595a" onclick="markVisited(&#39;bix0595a&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台北市"><div class="card-info"><div class="store-name">信義新天地A8館</div><span class="line-id">@983dfazy</span></div><a class="add-btn" href="https://line.me/ti/p/~@983dfazy" id="btn-983dfazy" onclick="markVisited(&#39;983dfazy&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="新竹市"><div class="card-info"><div class="store-name">新竹遠東</div><span class="line-id">@822rfnmr</span></div><a class="add-btn" href="https://line.me/ti/p/~@822rfnmr" id="btn-822rfnmr" onclick="markVisited(&#39;822rfnmr&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="桃園市"><div class="card-info"><div class="store-name">中壢SOGO</div><span class="line-id">@xcs3672w</span></div><a class="add-btn" href="https://line.me/ti/p/~@xcs3672w" id="btn-xcs3672w" onclick="markVisited(&#39;xcs3672w&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="新北市"><div class="card-info"><div class="store-name">板橋遠東</div><span class="line-id">@083zoknr</span></div><a class="add-btn" href="https://line.me/ti/p/~@083zoknr" id="btn-083zoknr" onclick="markVisited(&#39;083zoknr&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="新北市"><div class="card-info"><div class="store-name">中和環球</div><span class="line-id">@zgq9395a</span></div><a class="add-btn" href="https://line.me/ti/p/~@zgq9395a" id="btn-zgq9395a" onclick="markVisited(&#39;zgq9395a&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="新北市"><div class="card-info"><div class="store-name">板橋大遠百</div><span class="line-id">@585clqqg</span></div><a class="add-btn" href="https://line.me/ti/p/~@585clqqg" id="btn-585clqqg" onclick="markVisited(&#39;585clqqg&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="新竹市"><div class="card-info"><div class="store-name">新竹巨城</div><span class="line-id">@532otwmb</span></div><a class="add-btn" href="https://line.me/ti/p/~@532otwmb" id="btn-532otwmb" onclick="markVisited(&#39;532otwmb&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台北市"><div class="card-info"><div class="store-name">美麗華</div><span class="line-id">@660hextn</span></div><a class="add-btn" href="https://line.me/ti/p/~@660hextn" id="btn-660hextn" onclick="markVisited(&#39;660hextn&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="桃園市"><div class="card-info"><div class="store-name">中壢大江</div><span class="line-id">@099ldnvw</span></div><a class="add-btn" href="https://line.me/ti/p/~@099ldnvw" id="btn-099ldnvw" onclick="markVisited(&#39;099ldnvw&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="宜蘭縣"><div class="card-info"><div class="store-name">新月廣場</div><span class="line-id">@027iendl</span></div><a class="add-btn" href="https://line.me/ti/p/~@027iendl" id="btn-027iendl" onclick="markVisited(&#39;027iendl&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台北市"><div class="card-info"><div class="store-name">潤泰南港車站店</div><span class="line-id">@924tguor</span></div><a class="add-btn" href="https://line.me/ti/p/~@924tguor" id="btn-924tguor" onclick="markVisited(&#39;924tguor&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="苗栗縣"><div class="card-info"><div class="store-name">苗栗尚順</div><span class="line-id">@185vowmo</span></div><a class="add-btn" href="https://line.me/ti/p/~@185vowmo" id="btn-185vowmo" onclick="markVisited(&#39;185vowmo&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="新北市"><div class="card-info"><div class="store-name">汐科遠雄</div><span class="line-id">@mhb3876c</span></div><a class="add-btn" href="https://line.me/ti/p/~@mhb3876c" id="btn-mhb3876c" onclick="markVisited(&#39;mhb3876c&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="桃園市"><div class="card-info"><div class="store-name">桃園環球A8</div><span class="line-id">@lae4656h</span></div><a class="add-btn" href="https://line.me/ti/p/~@lae4656h" id="btn-lae4656h" onclick="markVisited(&#39;lae4656h&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="新竹市"><div class="card-info"><div class="store-name">新竹遠雄湳雅</div><span class="line-id">@agl4214l</span></div><a class="add-btn" href="https://line.me/ti/p/~@agl4214l" id="btn-agl4214l" onclick="markVisited(&#39;agl4214l&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="新北市"><div class="card-info"><div class="store-name">樹林秀泰</div><span class="line-id">@046txnme</span></div><a class="add-btn" href="https://line.me/ti/p/~@046txnme" id="btn-046txnme" onclick="markVisited(&#39;046txnme&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="新北市"><div class="card-info"><div class="store-name">淡水禮萊廣場</div><span class="line-id">@944creff</span></div><a class="add-btn" href="https://line.me/ti/p/~@944creff" id="btn-944creff" onclick="markVisited(&#39;944creff&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台北市"><div class="card-info"><div class="store-name">天母三越</div><span class="line-id">@237annfd</span></div><a class="add-btn" href="https://line.me/ti/p/~@237annfd" id="btn-237annfd" onclick="markVisited(&#39;237annfd&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台北市"><div class="card-info"><div class="store-name">遠百信義A13</div><span class="line-id">@020sqlyp</span></div><a class="add-btn" href="https://line.me/ti/p/~@020sqlyp" id="btn-020sqlyp" onclick="markVisited(&#39;020sqlyp&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="桃園市"><div class="card-info"><div class="store-name">台茂購物中心</div><span class="line-id">@504tdsbb</span></div><a class="add-btn" href="https://line.me/ti/p/~@504tdsbb" id="btn-504tdsbb" onclick="markVisited(&#39;504tdsbb&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="新北市"><div class="card-info"><div class="store-name">宏匯廣場</div><span class="line-id">@513vgbqo</span></div><a class="add-btn" href="https://line.me/ti/p/~@513vgbqo" id="btn-513vgbqo" onclick="markVisited(&#39;513vgbqo&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="桃園市"><div class="card-info"><div class="store-name">桃園環球A19</div><span class="line-id">@403qwxdn</span></div><a class="add-btn" href="https://line.me/ti/p/~@403qwxdn" id="btn-403qwxdn" onclick="markVisited(&#39;403qwxdn&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="新竹縣"><div class="card-info"><div class="store-name">竹北遠東</div><span class="line-id">@642vdyvq</span></div><a class="add-btn" href="https://line.me/ti/p/~@642vdyvq" id="btn-642vdyvq" onclick="markVisited(&#39;642vdyvq&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="新竹縣"><div class="card-info"><div class="store-name">新竹享平方</div><span class="line-id">@062qoqex</span></div><a class="add-btn" href="https://line.me/ti/p/~@062qoqex" id="btn-062qoqex" onclick="markVisited(&#39;062qoqex&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="新北市"><div class="card-info"><div class="store-name">新店裕隆城</div><span class="line-id">@491uicsm</span></div><a class="add-btn" href="https://line.me/ti/p/~@491uicsm" id="btn-491uicsm" onclick="markVisited(&#39;491uicsm&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台北市"><div class="card-info"><div class="store-name">南港LaLaport</div><span class="line-id">@924ngwfb</span></div><a class="add-btn" href="https://line.me/ti/p/~@924ngwfb" id="btn-924ngwfb" onclick="markVisited(&#39;924ngwfb&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台中市"><div class="card-info"><div class="store-name">台中中友</div><span class="line-id">@815dstuy</span></div><a class="add-btn" href="https://line.me/ti/p/~@815dstuy" id="btn-815dstuy" onclick="markVisited(&#39;815dstuy&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台中市"><div class="card-info"><div class="store-name">豐原太平洋</div><span class="line-id">@094mvrhb</span></div><a class="add-btn" href="https://line.me/ti/p/~@094mvrhb" id="btn-094mvrhb" onclick="markVisited(&#39;094mvrhb&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台中市"><div class="card-info"><div class="store-name">台中遠東</div><span class="line-id">@147vfxjr</span></div><a class="add-btn" href="https://line.me/ti/p/~@147vfxjr" id="btn-147vfxjr" onclick="markVisited(&#39;147vfxjr&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台中市"><div class="card-info"><div class="store-name">廣三SOGO</div><span class="line-id">@526bsjmb</span></div><a class="add-btn" href="https://line.me/ti/p/~@526bsjmb" id="btn-526bsjmb" onclick="markVisited(&#39;526bsjmb&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台中市"><div class="card-info"><div class="store-name">台中三越</div><span class="line-id">@833rhkmr</span></div><a class="add-btn" href="https://line.me/ti/p/~@833rhkmr" id="btn-833rhkmr" onclick="markVisited(&#39;833rhkmr&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="嘉義市"><div class="card-info"><div class="store-name">嘉義遠東</div><span class="line-id">@gno1826d</span></div><a class="add-btn" href="https://line.me/ti/p/~@gno1826d" id="btn-gno1826d" onclick="markVisited(&#39;gno1826d&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="嘉義市"><div class="card-info"><div class="store-name">嘉義耐斯</div><span class="line-id">@121nsdww</span></div><a class="add-btn" href="https://line.me/ti/p/~@121nsdww" id="btn-121nsdww" onclick="markVisited(&#39;121nsdww&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="嘉義市"><div class="card-info"><div class="store-name">嘉義三越</div><span class="line-id">@zhj4962p</span></div><a class="add-btn" href="https://line.me/ti/p/~@zhj4962p" id="btn-zhj4962p" onclick="markVisited(&#39;zhj4962p&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台中市"><div class="card-info"><div class="store-name">台中新時代</div><span class="line-id">@hdg3289a</span></div><a class="add-btn" href="https://line.me/ti/p/~@hdg3289a" id="btn-hdg3289a" onclick="markVisited(&#39;hdg3289a&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台中市"><div class="card-info"><div class="store-name">文心秀泰</div><span class="line-id">@605dilqq</span></div><a class="add-btn" href="https://line.me/ti/p/~@605dilqq" id="btn-605dilqq" onclick="markVisited(&#39;605dilqq&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台中市"><div class="card-info"><div class="store-name">麗寶一期</div><span class="line-id">@829adhop</span></div><a class="add-btn" href="https://line.me/ti/p/~@829adhop" id="btn-829adhop" onclick="markVisited(&#39;829adhop&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台中市"><div class="card-info"><div class="store-name">台中港三井</div><span class="line-id">@816xpruh</span></div><a class="add-btn" href="https://line.me/ti/p/~@816xpruh" id="btn-816xpruh" onclick="markVisited(&#39;816xpruh&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台中市"><div class="card-info"><div class="store-name">台中Lalaport</div><span class="line-id">@620dfrfm</span></div><a class="add-btn" href="https://line.me/ti/p/~@620dfrfm" id="btn-620dfrfm" onclick="markVisited(&#39;620dfrfm&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台中市"><div class="card-info"><div class="store-name">台中漢神洲際</div><span class="line-id">@218xxrbx</span></div><a class="add-btn" href="https://line.me/ti/p/~@218xxrbx" id="btn-218xxrbx" onclick="markVisited(&#39;218xxrbx&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="高雄市"><div class="card-info"><div class="store-name">高雄漢神</div><span class="line-id">@897upgfr</span></div><a class="add-btn" href="https://line.me/ti/p/~@897upgfr" id="btn-897upgfr" onclick="markVisited(&#39;897upgfr&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="高雄市"><div class="card-info"><div class="store-name">崇光高雄</div><span class="line-id">@845nallq</span></div><a class="add-btn" href="https://line.me/ti/p/~@845nallq" id="btn-845nallq" onclick="markVisited(&#39;845nallq&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="屏東縣"><div class="card-info"><div class="store-name">屏東太平洋</div><span class="line-id">@ess7711t</span></div><a class="add-btn" href="https://line.me/ti/p/~@ess7711t" id="btn-ess7711t" onclick="markVisited(&#39;ess7711t&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台南市"><div class="card-info"><div class="store-name">台南遠百</div><span class="line-id">@373rxyat</span></div><a class="add-btn" href="https://line.me/ti/p/~@373rxyat" id="btn-373rxyat" onclick="markVisited(&#39;373rxyat&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="高雄市"><div class="card-info"><div class="store-name">高雄大遠百</div><span class="line-id">@204edsnm</span></div><a class="add-btn" href="https://line.me/ti/p/~@204edsnm" id="btn-204edsnm" onclick="markVisited(&#39;204edsnm&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台南市"><div class="card-info"><div class="store-name">台南西門</div><span class="line-id">@344rybaf</span></div><a class="add-btn" href="https://line.me/ti/p/~@344rybaf" id="btn-344rybaf" onclick="markVisited(&#39;344rybaf&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="高雄市"><div class="card-info"><div class="store-name">漢神巨蛋</div><span class="line-id">@ldh6278d</span></div><a class="add-btn" href="https://line.me/ti/p/~@ldh6278d" id="btn-ldh6278d" onclick="markVisited(&#39;ldh6278d&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="高雄市"><div class="card-info"><div class="store-name">高雄左營</div><span class="line-id">@obz8096L</span></div><a class="add-btn" href="https://line.me/ti/p/~@obz8096L" id="btn-obz8096L" onclick="markVisited(&#39;obz8096L&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="高雄市"><div class="card-info"><div class="store-name">夢時代二館</div><span class="line-id">@ott3541o</span></div><a class="add-btn" href="https://line.me/ti/p/~@ott3541o" id="btn-ott3541o" onclick="markVisited(&#39;ott3541o&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="屏東縣"><div class="card-info"><div class="store-name">屏東環球</div><span class="line-id">@xhi2668e</span></div><a class="add-btn" href="https://line.me/ti/p/~@xhi2668e" id="btn-xhi2668e" onclick="markVisited(&#39;xhi2668e&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台南市"><div class="card-info"><div class="store-name">南紡購物中心</div><span class="line-id">@msq0107x</span></div><a class="add-btn" href="https://line.me/ti/p/~@msq0107x" id="btn-msq0107x" onclick="markVisited(&#39;msq0107x&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="澎湖縣"><div class="card-info"><div class="store-name">澎坊商場</div><span class="line-id">@185ybuaz</span></div><a class="add-btn" href="https://line.me/ti/p/~@185ybuaz" id="btn-185ybuaz" onclick="markVisited(&#39;185ybuaz&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="高雄市"><div class="card-info"><div class="store-name">高雄大立</div><span class="line-id">@917hatdy</span></div><a class="add-btn" href="https://line.me/ti/p/~@917hatdy" id="btn-917hatdy" onclick="markVisited(&#39;917hatdy&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="高雄市"><div class="card-info"><div class="store-name">義大二館</div><span class="line-id">@bxd6822t</span></div><a class="add-btn" href="https://line.me/ti/p/~@bxd6822t" id="btn-bxd6822t" onclick="markVisited(&#39;bxd6822t&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="高雄市"><div class="card-info"><div class="store-name">義享天地</div><span class="line-id">@777nkbeo</span></div><a class="add-btn" href="https://line.me/ti/p/~@777nkbeo" id="btn-777nkbeo" onclick="markVisited(&#39;777nkbeo&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="高雄市"><div class="card-info"><div class="store-name">大魯閣新光</div><span class="line-id">@fko7562c</span></div><a class="add-btn" href="https://line.me/ti/p/~@fko7562c" id="btn-fko7562c" onclick="markVisited(&#39;fko7562c&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台南市"><div class="card-info"><div class="store-name">台南三井</div><span class="line-id">@212isujx</span></div><a class="add-btn" href="https://line.me/ti/p/~@212isujx" id="btn-212isujx" onclick="markVisited(&#39;212isujx&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="花蓮縣"><div class="card-info"><div class="store-name">花蓮遠東</div><span class="line-id">@ymc0892z</span></div><a class="add-btn" href="https://line.me/ti/p/~@ymc0892z" id="btn-ymc0892z" onclick="markVisited(&#39;ymc0892z&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台東縣"><div class="card-info"><div class="store-name">台東家樂福</div><span class="line-id">@438glrqv</span></div><a class="add-btn" href="https://line.me/ti/p/~@438glrqv" id="btn-438glrqv" onclick="markVisited(&#39;438glrqv&#39;)" rel="noopener" target="_blank">＋ 加好友</a></div>
+<div class="card" data-region="台東縣"><div class="card-info"><div class="store-name">台東秀泰</div><span class="line-id">@438glrqv</span></div><div class="card-actions"><a class="add-friend-btn" href="https://line.me/R/ti/p/@438glrqv" rel="noopener" target="_blank">＋ 加好友</a></div></div></div>
+<div id="page-draws" style="display:block;">
+<h1 class="draw-main-title">9/4 9/5抽陀螺</h1>
+<div class="continuous-draw-guide">
+<strong>連續抽選模式操作方式</strong><br>
+    1. 先選想抽的縣市（如果想全抽就按全部）<br>
+    2. 按「開啟抽選」，先抽第一個<br>
+    3. 抽完之後，只要一直按「完成並開啟下一個」，就可以一直抽下去
+</div>
+<div class="pk-cheeks"><span></span><span></span></div>
+<div class="pk-search-panel">
+<div class="pk-search-title">🔍 品項查詢（模糊搜尋）</div>
+<div class="pk-search-row">
+<input autocomplete="off" class="pk-search-input" id="drawSearchInput" placeholder="例：UX-20、ux20、龍王、發射器" type="search"/>
+<button class="pk-search-clear" id="drawSearchClear" type="button">清除</button>
+</div>
+<div class="pk-chip-row" id="drawSearchChips">
+<button class="pk-chip active" data-kw="" type="button">全部</button>
+<button class="pk-chip" data-kw="BX-00" type="button">BX-00</button>
+<button class="pk-chip" data-kw="UX-20" type="button">UX-20</button>
+<button class="pk-chip" data-kw="UX-21" type="button">UX-21</button>
+<button class="pk-chip" data-kw="UX-19" type="button">UX-19</button>
+<button class="pk-chip" data-kw="UX-15" type="button">UX-15</button>
+</div>
+<div class="pk-search-result" id="drawSearchResult"></div>
+</div>
+<div class="draw-filter-btn-group"><button class="filter-btn active" onclick="filterDrawRegion(&#39;all&#39;, this)">全部 (47)</button><button class="filter-btn" onclick="filterDrawRegion(&#39;台北市&#39;, this)">台北市 (10)</button><button class="filter-btn" onclick="filterDrawRegion(&#39;新北市&#39;, this)">新北市 (4)</button><button class="filter-btn" onclick="filterDrawRegion(&#39;桃園市&#39;, this)">桃園市 (2)</button><button class="filter-btn" onclick="filterDrawRegion(&#39;新竹市&#39;, this)">新竹市 (3)</button><button class="filter-btn" onclick="filterDrawRegion(&#39;新竹縣&#39;, this)">新竹縣 (1)</button><button class="filter-btn" onclick="filterDrawRegion(&#39;台中市&#39;, this)">台中市 (5)</button><button class="filter-btn" onclick="filterDrawRegion(&#39;彰化縣&#39;, this)">彰化縣 (2)</button><button class="filter-btn" onclick="filterDrawRegion(&#39;雲林縣&#39;, this)">雲林縣 (1)</button><button class="filter-btn" onclick="filterDrawRegion(&#39;嘉義市&#39;, this)">嘉義市 (2)</button><button class="filter-btn" onclick="filterDrawRegion(&#39;台南市&#39;, this)">台南市 (5)</button><button class="filter-btn" onclick="filterDrawRegion(&#39;高雄市&#39;, this)">高雄市 (8)</button><button class="filter-btn" onclick="filterDrawRegion(&#39;屏東縣&#39;, this)">屏東縣 (2)</button><button class="filter-btn" onclick="filterDrawRegion(&#39;宜蘭縣&#39;, this)">宜蘭縣 (1)</button><button class="filter-btn" onclick="filterDrawRegion(&#39;台東縣&#39;, this)">台東縣 (1)</button></div>
+<div class="continuous-draw-panel" id="continuousDrawPanel">
+<div class="continuous-draw-title">📱 連續抽選模式</div>
+<div class="continuous-draw-progress" id="continuousDrawProgress">第 1 / 47 家</div>
+<div class="continuous-draw-store" id="continuousDrawStore">Funbox 三越南西店　（10 個抽選）</div>
+<div class="continuous-draw-product" id="continuousDrawProduct">BX-00 蒼龍神劍3-60F V2（$350）</div>
+<button class="continuous-draw-open" id="continuousDrawOpen" type="button" data-url="https://lin.ee/safDqUe">🔗 開啟抽選</button>
+<button class="continuous-draw-next" id="continuousDrawNext" type="button">✅ 完成並開啟下一個</button>
+</div>
+<div class="pk-no-result" id="drawNoResult">⚡ 找不到符合的品項，試試看另一個關鍵字或切換縣市。</div>
+<div class="draw-list"><div class="draw-city-group" data-draw-city-group="台北市"><div class="draw-city" data-draw-city-heading="台北市">台北市</div><div class="draw-store" data-draw-city="台北市"><div class="draw-store-name">Funbox 三越南西店</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍3-60F V2（$350）</div><a class="draw-link" href="https://lin.ee/safDqUe" id="draw-da15213bdb13" onclick="markDrawVisited(&#39;draw-da15213bdb13&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-00 暴風天馬3-70RA（$350）</div><a class="draw-link" href="https://lin.ee/wYrNdRC" id="draw-930a080ab09f" onclick="markDrawVisited(&#39;draw-930a080ab09f&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-26 獨角刺心（$295）</div><a class="draw-link" href="https://lin.ee/T5Wn9bw" id="draw-c9946c209c37" onclick="markDrawVisited(&#39;draw-c9946c209c37&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-33 皓戰猛虎（$295）</div><a class="draw-link" href="https://lin.ee/SCIl52o" id="draw-dde14ebe2a5d" onclick="markDrawVisited(&#39;draw-dde14ebe2a5d&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-45 武士魂斬（$325）</div><a class="draw-link" href="https://lin.ee/8BKFd8T" id="draw-e235ac719c49" onclick="markDrawVisited(&#39;draw-e235ac719c49&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神LF（$595）</div><a class="draw-link" href="https://lin.ee/vneOzIi" id="draw-e0cc1ffcd40b" onclick="markDrawVisited(&#39;draw-e0cc1ffcd40b&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/oD41qlW" id="draw-e2d0c6579aef" onclick="markDrawVisited(&#39;draw-e2d0c6579aef&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/5WCU1Vh" id="draw-d6d8c03f5741" onclick="markDrawVisited(&#39;draw-d6d8c03f5741&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-01 烈焰飛鳳S（$350）</div><a class="draw-link" href="https://lin.ee/ueidV90" id="draw-792bfbdb9f5f" onclick="markDrawVisited(&#39;draw-792bfbdb9f5f&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-04 銀牙烈虎S（$350）</div><a class="draw-link" href="https://lin.ee/XJIS7rA" id="draw-8a0e73ae3f10" onclick="markDrawVisited(&#39;draw-8a0e73ae3f10&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="台北市"><div class="draw-store-name">來玩聚-北車地下街</div><div class="draw-start">抽選時間：2026/09/04 12:00~2026/09/05 20:30</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 暴風天馬（$350）</div><a class="draw-link" href="https://lin.ee/sFJRqbL" id="draw-1503d3265b55" onclick="markDrawVisited(&#39;draw-1503d3265b55&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-10 極限衝擊戰鬥盤（$850）</div><a class="draw-link" href="https://lin.ee/sVMalX9j" id="draw-d7120a42758b" onclick="markDrawVisited(&#39;draw-d7120a42758b&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-18 發射器（$250）</div><a class="draw-link" href="https://lin.ee/qo0YNUu" id="draw-0bc4cc2ec6f5" onclick="markDrawVisited(&#39;draw-0bc4cc2ec6f5&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-26 獨角刺心（$295）</div><a class="draw-link" href="https://lin.ee/uReFQuK" id="draw-bdaf8e50fc5a" onclick="markDrawVisited(&#39;draw-bdaf8e50fc5a&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-33 皓戰猛虎（$295）</div><a class="draw-link" href="https://lin.ee/WjfQVWWP" id="draw-d200a402f02d" onclick="markDrawVisited(&#39;draw-d200a402f02d&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-51 黑綠旋風拉線發射器（$250）</div><a class="draw-link" href="https://lin.ee/6uMADK5" id="draw-c6d840ff131d" onclick="markDrawVisited(&#39;draw-c6d840ff131d&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-02 惡魔戰錘（$395）</div><a class="draw-link" href="https://lin.ee/5PW6o5y" id="draw-f90d8bc4ee25" onclick="markDrawVisited(&#39;draw-f90d8bc4ee25&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀戰神（$595）</div><a class="draw-link" href="https://lin.ee/rgYFBku" id="draw-6f392a83d4b0" onclick="markDrawVisited(&#39;draw-6f392a83d4b0&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔幽冥改造組（$895）</div><a class="draw-link" href="https://lin.ee/z9mO3Wy" id="draw-fb869744f508" onclick="markDrawVisited(&#39;draw-fb869744f508&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-01 烈焰飛鳳S（$350）</div><a class="draw-link" href="https://lin.ee/XK5mj0F" id="draw-aef8a6ec9ce8" onclick="markDrawVisited(&#39;draw-aef8a6ec9ce8&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="台北市"><div class="draw-store-name">Fun box忠孝SOGO</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍（$350）</div><a class="draw-link" href="https://lin.ee/ZxPrRKL" id="draw-fab8f4216059" onclick="markDrawVisited(&#39;draw-fab8f4216059&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-18 X旋風發射器 【右迴旋】（$250）</div><a class="draw-link" href="https://lin.ee/rYCfiRS" id="draw-b5005e7407f8" onclick="markDrawVisited(&#39;draw-b5005e7407f8&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-37 雙重極限衝擊戰鬥盤 豪華組（$2,750）</div><a class="draw-link" href="https://lin.ee/z17m9mM1" id="draw-9859d6a77343" onclick="markDrawVisited(&#39;draw-9859d6a77343&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-45 武士魂斬（$325）</div><a class="draw-link" href="https://lin.ee/785PX2p" id="draw-d0a66ace0e3e" onclick="markDrawVisited(&#39;draw-d0a66ace0e3e&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-51 旋風發射器 黑綠（$250）</div><a class="draw-link" href="https://lin.ee/tldmGpM" id="draw-f78844b50040" onclick="markDrawVisited(&#39;draw-f78844b50040&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-02 惡魔戰錘（$395）</div><a class="draw-link" href="https://lin.ee/wSof0Vt" id="draw-0748b6cdb263" onclick="markDrawVisited(&#39;draw-0748b6cdb263&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神（$595）</div><a class="draw-link" href="https://lin.ee/89pxHTa" id="draw-1d408647a63f" onclick="markDrawVisited(&#39;draw-1d408647a63f&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔幽冥改造組（$895）</div><a class="draw-link" href="https://lin.ee/ryTwnfS" id="draw-cb121da70101" onclick="markDrawVisited(&#39;draw-cb121da70101&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/X0ssk1w" id="draw-fef4db10cfe7" onclick="markDrawVisited(&#39;draw-fef4db10cfe7&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="台北市"><div class="draw-store-name">Funbox 美麗華</div><div class="draw-start">抽選日期：2026/09/04</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍 3-60F V2（$350）</div><a class="draw-link" href="https://lin.ee/wWzOz0G" id="draw-76f784f07b9f" onclick="markDrawVisited(&#39;draw-76f784f07b9f&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-26 獨角刺心 5-60GP（$295）</div><a class="draw-link" href="https://lin.ee/SX7w6tZ" id="draw-91d2222d8984" onclick="markDrawVisited(&#39;draw-91d2222d8984&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-33 皓戰猛虎 3-60U（$295）</div><a class="draw-link" href="https://lin.ee/ZAbTKi7" id="draw-1b296dc77b00" onclick="markDrawVisited(&#39;draw-1b296dc77b00&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-37 雙重極限衝擊戰鬥盤豪華組（$2,750）</div><a class="draw-link" href="https://lin.ee/85UmwDEM" id="draw-10c4b8c810a0" onclick="markDrawVisited(&#39;draw-10c4b8c810a0&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-45 武士魂斬 6-70M（$325）</div><a class="draw-link" href="https://lin.ee/y1zKx5W" id="draw-97d7bcda168b" onclick="markDrawVisited(&#39;draw-97d7bcda168b&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神（$595）</div><a class="draw-link" href="https://lin.ee/YEjtQAn" id="draw-3bdb67cb40bd" onclick="markDrawVisited(&#39;draw-3bdb67cb40bd&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/ojSXOr2" id="draw-d40a7fce72ff" onclick="markDrawVisited(&#39;draw-d40a7fce72ff&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊 BK1-50I（$495）</div><a class="draw-link" href="https://lin.ee/TUogZd8" id="draw-ff66083bceaf" onclick="markDrawVisited(&#39;draw-ff66083bceaf&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-01 烈焰飛鳳S 3-80T（$350）</div><a class="draw-link" href="https://lin.ee/zqKWBXd" id="draw-13a8ad35b9cb" onclick="markDrawVisited(&#39;draw-13a8ad35b9cb&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-04 銀牙烈虎S 4-80P（$350）</div><a class="draw-link" href="https://lin.ee/xO0pNXN" id="draw-5489519d5f17" onclick="markDrawVisited(&#39;draw-5489519d5f17&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="台北市"><div class="draw-store-name">Funbox天母三越店</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 暴風天馬（$350）</div><a class="draw-link" href="https://lin.ee/zfyVDku" id="draw-55682eb6364f" onclick="markDrawVisited(&#39;draw-55682eb6364f&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍V2（$350）</div><a class="draw-link" href="https://lin.ee/PLbLMXo" id="draw-036bea0b8f4f" onclick="markDrawVisited(&#39;draw-036bea0b8f4f&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-26 獨角刺心（$295）</div><a class="draw-link" href="https://lin.ee/qW7Oiqi" id="draw-d58753cf021f" onclick="markDrawVisited(&#39;draw-d58753cf021f&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-02 惡魔戰錘（$395）</div><a class="draw-link" href="https://lin.ee/9sGjpih" id="draw-324d9241afbc" onclick="markDrawVisited(&#39;draw-324d9241afbc&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/nziJiOE" id="draw-78902f3f5e90" onclick="markDrawVisited(&#39;draw-78902f3f5e90&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-01 烈焰飛鳳S（$350）</div><a class="draw-link" href="https://lin.ee/n4KT7gJ" id="draw-015409d6334c" onclick="markDrawVisited(&#39;draw-015409d6334c&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-04 銀牙烈虎S（$350）</div><a class="draw-link" href="https://lin.ee/UNUtlZi" id="draw-bf9cfecb4f61" onclick="markDrawVisited(&#39;draw-bf9cfecb4f61&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="台北市"><div class="draw-store-name">Funbox-信義A8店(陀螺販售)</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍3-60F V2（$350）</div><a class="draw-link" href="https://lin.ee/tXdvUyb" id="draw-e325259460ea" onclick="markDrawVisited(&#39;draw-e325259460ea&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-37 雙重極限衝擊戰鬥盤 豪華組（$2,750）</div><a class="draw-link" href="https://lin.ee/ogsBWHC7" id="draw-33387317e149" onclick="markDrawVisited(&#39;draw-33387317e149&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神LF（$595）</div><a class="draw-link" href="https://lin.ee/Tw4w7OtZ" id="draw-d3b65e6416b7" onclick="markDrawVisited(&#39;draw-d3b65e6416b7&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/O57EuiK" id="draw-708152965968" onclick="markDrawVisited(&#39;draw-708152965968&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-12 鳳凰閃焰（$350）</div><a class="draw-link" href="https://lin.ee/TlCMsiu" id="draw-eacfb0872043" onclick="markDrawVisited(&#39;draw-eacfb0872043&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/RnPWYrN" id="draw-b5f4d3361c71" onclick="markDrawVisited(&#39;draw-b5f4d3361c71&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="台北市"><div class="draw-store-name">Funbox-南港潤泰</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍3-60F V2（$350）</div><a class="draw-link" href="https://lin.ee/7JT3H0I" id="draw-3c70f87dcbcd" onclick="markDrawVisited(&#39;draw-3c70f87dcbcd&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-26 獨角刺心（$295）</div><a class="draw-link" href="https://lin.ee/N8zhtwT" id="draw-c3c2d2831d18" onclick="markDrawVisited(&#39;draw-c3c2d2831d18&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-33 皓戰猛虎（$295）</div><a class="draw-link" href="https://lin.ee/yxOXnmz" id="draw-729f6e30c10b" onclick="markDrawVisited(&#39;draw-729f6e30c10b&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-50 天堂日輪 隨機強化組（$350）</div><a class="draw-link" href="https://lin.ee/ymToMDv" id="draw-4f2d73cbb09c" onclick="markDrawVisited(&#39;draw-4f2d73cbb09c&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-02 惡魔戰鎚（$395）</div><a class="draw-link" href="https://lin.ee/pm0qB4X" id="draw-887fa8be5a31" onclick="markDrawVisited(&#39;draw-887fa8be5a31&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-19 子彈獅鷲H（$550）</div><a class="draw-link" href="https://lin.ee/YtvvOG9" id="draw-6e8ae76dc962" onclick="markDrawVisited(&#39;draw-6e8ae76dc962&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神LF（$595）</div><a class="draw-link" href="https://lin.ee/p6sOG89" id="draw-1a78a0fd6488" onclick="markDrawVisited(&#39;draw-1a78a0fd6488&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/QGvGCW5" id="draw-a857465e97e5" onclick="markDrawVisited(&#39;draw-a857465e97e5&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-01 烈焰飛鳳S（$350）</div><a class="draw-link" href="https://lin.ee/8SN35Rs" id="draw-bd6bcec5b424" onclick="markDrawVisited(&#39;draw-bd6bcec5b424&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-04 銀牙烈虎S（$350）</div><a class="draw-link" href="https://lin.ee/OeEFp2B" id="draw-820ae32adc43" onclick="markDrawVisited(&#39;draw-820ae32adc43&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="台北市"><div class="draw-store-name">Funbox 三越站前店</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍3-60F V2（$350）</div><a class="draw-link" href="https://lin.ee/YPG2HJk" id="draw-863779dcfe7c" onclick="markDrawVisited(&#39;draw-863779dcfe7c&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神（$595）</div><a class="draw-link" href="https://lin.ee/vYDc43J" id="draw-493dcb226dd8" onclick="markDrawVisited(&#39;draw-493dcb226dd8&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/pyNpoPN" id="draw-1166fbe2bf23" onclick="markDrawVisited(&#39;draw-1166fbe2bf23&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/OVePkZs" id="draw-85e7b696abc7" onclick="markDrawVisited(&#39;draw-85e7b696abc7&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="台北市"><div class="draw-store-name">Funbox 天母SOGO店</div><div class="draw-start">抽選開始：2026/09/04 11:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍3-60F V2（$350）</div><a class="draw-link" href="https://lin.ee/RcSDDix" id="draw-ec07abaac5f8" onclick="markDrawVisited(&#39;draw-ec07abaac5f8&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神LF（$595）</div><a class="draw-link" href="https://lin.ee/tFot4Guw" id="draw-cc1779408179" onclick="markDrawVisited(&#39;draw-cc1779408179&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/pJjYgWw" id="draw-8dc6a049a19c" onclick="markDrawVisited(&#39;draw-8dc6a049a19c&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/txDNS4N" id="draw-75c220499c92" onclick="markDrawVisited(&#39;draw-75c220499c92&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="台北市"><div class="draw-store-name">Funbox 遠百信義A13</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍（$350）</div><a class="draw-link" href="https://lin.ee/6MXlzET" id="draw-8126dcad0a25" onclick="markDrawVisited(&#39;draw-8126dcad0a25&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-37 雙重極限衝擊戰鬥盤 豪華組（$2,750）</div><a class="draw-link" href="https://lin.ee/6kgjSJZ" id="draw-3df38477f36a" onclick="markDrawVisited(&#39;draw-3df38477f36a&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神LF（$595）</div><a class="draw-link" href="https://lin.ee/QlgZ79L" id="draw-6119f821edb3" onclick="markDrawVisited(&#39;draw-6119f821edb3&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/ydwCkmY" id="draw-04f67c9c3b14" onclick="markDrawVisited(&#39;draw-04f67c9c3b14&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/uEkeETF" id="draw-dbca848bd68f" onclick="markDrawVisited(&#39;draw-dbca848bd68f&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div></div><div class="draw-city-group" data-draw-city-group="新北市"><div class="draw-city" data-draw-city-heading="新北市">新北市</div><div class="draw-store" data-draw-city="新北市"><div class="draw-store-name">Funbox板橋遠東店</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 暴風天馬3-70RA（$350）</div><a class="draw-link" href="https://lin.ee/Pka1ku2" id="draw-2a11da010953" onclick="markDrawVisited(&#39;draw-2a11da010953&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍V2（$350）</div><a class="draw-link" href="https://lin.ee/uVpfV2j" id="draw-7ef273f2fc8e" onclick="markDrawVisited(&#39;draw-7ef273f2fc8e&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-33 皓戰猛虎（$295）</div><a class="draw-link" href="https://lin.ee/XRRYfC9" id="draw-cefd27b972b0" onclick="markDrawVisited(&#39;draw-cefd27b972b0&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-11 衝擊龍神 豪華組（$550）</div><a class="draw-link" href="https://lin.ee/z6TXHvM" id="draw-401a90a95a07" onclick="markDrawVisited(&#39;draw-401a90a95a07&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神LF（$595）</div><a class="draw-link" href="https://lin.ee/U85OY6B" id="draw-ac44fed7aa96" onclick="markDrawVisited(&#39;draw-ac44fed7aa96&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/W4YWfXL" id="draw-029deb2bc540" onclick="markDrawVisited(&#39;draw-029deb2bc540&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/yfX1zfA" id="draw-64192caecd4d" onclick="markDrawVisited(&#39;draw-64192caecd4d&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-01 烈焰飛鳳S（$350）</div><a class="draw-link" href="https://lin.ee/zAUGc8K" id="draw-9ea2cfda7f95" onclick="markDrawVisited(&#39;draw-9ea2cfda7f95&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-04 銀牙烈虎S（$350）</div><a class="draw-link" href="https://lin.ee/yMjKKC4" id="draw-a838ee4f3d6c" onclick="markDrawVisited(&#39;draw-a838ee4f3d6c&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="新北市"><div class="draw-store-name">Funbox樹林秀泰店</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 暴風天馬（$350）</div><a class="draw-link" href="https://lin.ee/5wyZSJ5" id="draw-3a960b0dc98a" onclick="markDrawVisited(&#39;draw-3a960b0dc98a&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍V2（$350）</div><a class="draw-link" href="https://lin.ee/pVFQ7jG" id="draw-8e916cd5933e" onclick="markDrawVisited(&#39;draw-8e916cd5933e&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-10 極限衝擊戰鬥盤（$850）</div><a class="draw-link" href="https://lin.ee/vSA7Zxu5" id="draw-030fc3f76261" onclick="markDrawVisited(&#39;draw-030fc3f76261&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-18 X旋風發射器（$250）</div><a class="draw-link" href="https://lin.ee/vuaxC68d" id="draw-2e5319c60462" onclick="markDrawVisited(&#39;draw-2e5319c60462&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-25 專業收納包（$850）</div><a class="draw-link" href="https://lin.ee/saH4yrT" id="draw-34b00467e462" onclick="markDrawVisited(&#39;draw-34b00467e462&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-26 獨角刺心（$295）</div><a class="draw-link" href="https://lin.ee/TJZp8s4" id="draw-5b1348a542f2" onclick="markDrawVisited(&#39;draw-5b1348a542f2&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-30 X發射器改造型握把(黑紅)（$195）</div><a class="draw-link" href="https://lin.ee/6HZKxMr" id="draw-a959bc60b243" onclick="markDrawVisited(&#39;draw-a959bc60b243&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-32 寬型極限衝擊戰鬥盤（$1,250）</div><a class="draw-link" href="https://lin.ee/8fWeyhW" id="draw-f4585bb1caf4" onclick="markDrawVisited(&#39;draw-f4585bb1caf4&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-40 左迴旋發射器(酒紅)（$250）</div><a class="draw-link" href="https://lin.ee/si7qji9" id="draw-fb98a9d54b10" onclick="markDrawVisited(&#39;draw-fb98a9d54b10&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-45 武士魂斬（$325）</div><a class="draw-link" href="https://lin.ee/UtwAzrjf" id="draw-566341ad140c" onclick="markDrawVisited(&#39;draw-566341ad140c&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-51 旋風發射器 黑綠（$250）</div><a class="draw-link" href="https://lin.ee/PLfF01V" id="draw-faa230a04e56" onclick="markDrawVisited(&#39;draw-faa230a04e56&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-57 3v3對戰收納盒（$250）</div><a class="draw-link" href="https://lin.ee/nar6FMu" id="draw-b8e3565df091" onclick="markDrawVisited(&#39;draw-b8e3565df091&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神（$595）</div><a class="draw-link" href="https://lin.ee/n5cDwZA" id="draw-db3a5f8b3ced" onclick="markDrawVisited(&#39;draw-db3a5f8b3ced&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/wzgWKRj" id="draw-0d408af480ab" onclick="markDrawVisited(&#39;draw-0d408af480ab&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/59VBJso" id="draw-e4f76194e169" onclick="markDrawVisited(&#39;draw-e4f76194e169&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-01 烈焰飛鳳（$350）</div><a class="draw-link" href="https://lin.ee/TkeJqInx" id="draw-a0a8b12f4daf" onclick="markDrawVisited(&#39;draw-a0a8b12f4daf&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-04 銀牙烈虎（$350）</div><a class="draw-link" href="https://lin.ee/VayWbgb" id="draw-ff076b4aae8e" onclick="markDrawVisited(&#39;draw-ff076b4aae8e&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="新北市"><div class="draw-store-name">FunBox Toys-汐止遠雄店</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 暴風天馬3-70R（$350）</div><a class="draw-link" href="https://lin.ee/PGX5Uk9" id="draw-3bb78c0f4f08" onclick="markDrawVisited(&#39;draw-3bb78c0f4f08&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍（$350）</div><a class="draw-link" href="https://lin.ee/TUTxeDL" id="draw-7ac5c8f88ca6" onclick="markDrawVisited(&#39;draw-7ac5c8f88ca6&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-26 獨角刺心（$295）</div><a class="draw-link" href="https://lin.ee/nfZ9huC" id="draw-a6e3440b3480" onclick="markDrawVisited(&#39;draw-a6e3440b3480&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-45 武士魂斬（$325）</div><a class="draw-link" href="https://lin.ee/oNFsjPf" id="draw-a59558c6ea23" onclick="markDrawVisited(&#39;draw-a59558c6ea23&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-50 天堂日輪 隨機強化組（$350）</div><a class="draw-link" href="https://lin.ee/9nllAXf" id="draw-a0e9f9103b3c" onclick="markDrawVisited(&#39;draw-a0e9f9103b3c&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神LF（$595）</div><a class="draw-link" href="https://lin.ee/pP9d1Px" id="draw-8a20e886f8fa" onclick="markDrawVisited(&#39;draw-8a20e886f8fa&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/wd23sQ4" id="draw-baa9f6211726" onclick="markDrawVisited(&#39;draw-baa9f6211726&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/ykm8MFh" id="draw-7f2c863b5520" onclick="markDrawVisited(&#39;draw-7f2c863b5520&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-01 烈燄飛鳳S（$350）</div><a class="draw-link" href="https://lin.ee/sus7G3a" id="draw-914bc08cd5b4" onclick="markDrawVisited(&#39;draw-914bc08cd5b4&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-04 銀牙烈虎S（$350）</div><a class="draw-link" href="https://lin.ee/QD9kqwf" id="draw-34daee8cbfee" onclick="markDrawVisited(&#39;draw-34daee8cbfee&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="新北市"><div class="draw-store-name">Funbox新店誠品店</div><div class="draw-start">抽選開始：2026/09/04 11:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 烈焰飛鳳S 3-80T（$350）</div><a class="draw-link" href="https://lin.ee/ZImHXO1" id="draw-e1daed407716" onclick="markDrawVisited(&#39;draw-e1daed407716&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍 3-60F Ver.2（$350）</div><a class="draw-link" href="https://lin.ee/yWF0nkm" id="draw-3b66092bb119" onclick="markDrawVisited(&#39;draw-3b66092bb119&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-37 雙重極限衝擊戰鬥盤豪華組（$2,750）</div><a class="draw-link" href="https://lin.ee/oiAxd9G" id="draw-8583889b7995" onclick="markDrawVisited(&#39;draw-8583889b7995&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-45 武士魂斬（$325）</div><a class="draw-link" href="https://lin.ee/YcPOIlw" id="draw-c374284e760e" onclick="markDrawVisited(&#39;draw-c374284e760e&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔幽冥改造組（$895）</div><a class="draw-link" href="https://lin.ee/p589taI" id="draw-b2e992ab4552" onclick="markDrawVisited(&#39;draw-b2e992ab4552&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-12 鳳凰閃焰 Z9-80WW（$350）</div><a class="draw-link" href="https://lin.ee/QSrsrke" id="draw-befeccfed315" onclick="markDrawVisited(&#39;draw-befeccfed315&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊 BK1-50I（$495）</div><a class="draw-link" href="https://lin.ee/xJjqiUa" id="draw-f22901bda93d" onclick="markDrawVisited(&#39;draw-f22901bda93d&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">孩之寶系列（依照賣場實際款式為主）</div><a class="draw-link" href="https://lin.ee/ZTOaK7Q" id="draw-d138f2fafa15" onclick="markDrawVisited(&#39;draw-d138f2fafa15&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div></div><div class="draw-city-group" data-draw-city-group="桃園市"><div class="draw-city" data-draw-city-heading="桃園市">桃園市</div><div class="draw-store" data-draw-city="桃園市"><div class="draw-store-name">Funbox-桃園站前三越</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-26 獨角刺心（$295）</div><a class="draw-link" href="https://lin.ee/qEcNM9w" id="draw-55a2e6f94a9b" onclick="markDrawVisited(&#39;draw-55a2e6f94a9b&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-33 皓戰猛虎（$295）</div><a class="draw-link" href="https://lin.ee/wmiuE0n" id="draw-c05964bec110" onclick="markDrawVisited(&#39;draw-c05964bec110&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-35 隨機強化組Vol.04（$295）</div><a class="draw-link" href="https://lin.ee/THnVN62k" id="draw-c8d5a31d6c57" onclick="markDrawVisited(&#39;draw-c8d5a31d6c57&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-02 惡魔戰錘（$395）</div><a class="draw-link" href="https://lin.ee/vhFWT494" id="draw-8c1ad1ad4925" onclick="markDrawVisited(&#39;draw-8c1ad1ad4925&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-11 衝擊龍神 豪華組（$550）</div><a class="draw-link" href="https://lin.ee/OizZgb2" id="draw-c53a37aca5b7" onclick="markDrawVisited(&#39;draw-c53a37aca5b7&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-15 鮫鯊狂鱗改造組（$795）</div><a class="draw-link" href="https://lin.ee/WlCghWy" id="draw-86b441af87d8" onclick="markDrawVisited(&#39;draw-86b441af87d8&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-19 子彈獅鷲H（$550）</div><a class="draw-link" href="https://lin.ee/yCscH9nD" id="draw-489aa2f55509" onclick="markDrawVisited(&#39;draw-489aa2f55509&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/xI92MJV" id="draw-417557a273ec" onclick="markDrawVisited(&#39;draw-417557a273ec&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/s1gxucV" id="draw-59a918e8bca9" onclick="markDrawVisited(&#39;draw-59a918e8bca9&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-18 腕龍鞭打 隨機強化組（$350）</div><a class="draw-link" href="https://lin.ee/N6Iy9Or" id="draw-5b02f17d0931" onclick="markDrawVisited(&#39;draw-5b02f17d0931&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-01 烈焰飛鳳S（$350）</div><a class="draw-link" href="https://lin.ee/rv8By2l" id="draw-f37f631e3d50" onclick="markDrawVisited(&#39;draw-f37f631e3d50&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-04 銀牙烈虎S（$350）</div><a class="draw-link" href="https://lin.ee/5t8EJHI" id="draw-0ac02390311e" onclick="markDrawVisited(&#39;draw-0ac02390311e&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="桃園市"><div class="draw-store-name">Funbox 中壢大江店</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍3-60F V2（$350）</div><a class="draw-link" href="https://lin.ee/WgeCVL5" id="draw-82bc255f2e5a" onclick="markDrawVisited(&#39;draw-82bc255f2e5a&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-37 雙重極限衝擊戰鬥盤 豪華組（$2,750）</div><a class="draw-link" href="https://lin.ee/O4ie6qM" id="draw-dd184e990fb7" onclick="markDrawVisited(&#39;draw-dd184e990fb7&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-45 武士魂斬（$325）</div><a class="draw-link" href="https://lin.ee/vmG73a5" id="draw-7552b2cfa799" onclick="markDrawVisited(&#39;draw-7552b2cfa799&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮譽武神LF（$595）</div><a class="draw-link" href="https://lin.ee/OA3c7Mr" id="draw-9ba401cc8271" onclick="markDrawVisited(&#39;draw-9ba401cc8271&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/rFOFhMp" id="draw-f06e632a1eb6" onclick="markDrawVisited(&#39;draw-f06e632a1eb6&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-01 烈焰飛鳳s（$350）</div><a class="draw-link" href="https://lin.ee/vWcxLus" id="draw-119e09c4eea6" onclick="markDrawVisited(&#39;draw-119e09c4eea6&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-04 銀牙烈虎s（$350）</div><a class="draw-link" href="https://lin.ee/YeQUSWK" id="draw-75a321a0c096" onclick="markDrawVisited(&#39;draw-75a321a0c096&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div></div><div class="draw-city-group" data-draw-city-group="新竹市"><div class="draw-city" data-draw-city-heading="新竹市">新竹市</div><div class="draw-store" data-draw-city="新竹市"><div class="draw-store-name">Funbox-新竹遠東店</div><div class="draw-start">抽選時間：2026/09/04~2026/09/05（營業時間 11:00~21:00）</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍3-60F V2（$350）</div><a class="draw-link" href="https://lin.ee/PuaKA54" id="draw-d743bc4fad64" onclick="markDrawVisited(&#39;draw-d743bc4fad64&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神LF（$595）</div><a class="draw-link" href="https://lin.ee/ReA7kmv" id="draw-3fa585f89e4f" onclick="markDrawVisited(&#39;draw-3fa585f89e4f&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/PuWtTsF" id="draw-5adf68269352" onclick="markDrawVisited(&#39;draw-5adf68269352&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/uJJrE9X" id="draw-8ce02f1cf682" onclick="markDrawVisited(&#39;draw-8ce02f1cf682&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="新竹市"><div class="draw-store-name">Funbox-新竹遠雄店</div><div class="draw-start">抽選日期：2026/09/04~2026/09/05</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍 3-60F（$350）</div><a class="draw-link" href="https://lin.ee/P0vmXLA" id="draw-9ddf5790bed1" onclick="markDrawVisited(&#39;draw-9ddf5790bed1&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神（$595）</div><a class="draw-link" href="https://lin.ee/yNi1yX5" id="draw-0a4ff4f1eb88" onclick="markDrawVisited(&#39;draw-0a4ff4f1eb88&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/5ZrY4s6R" id="draw-887b617589b8" onclick="markDrawVisited(&#39;draw-887b617589b8&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/pXZEoGWs" id="draw-b22fcb416a60" onclick="markDrawVisited(&#39;draw-b22fcb416a60&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="新竹市"><div class="draw-store-name">Funbox 新竹巨城店</div><div class="draw-start">抽選日期：2026/09/04~2026/09/05</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍（$350）</div><a class="draw-link" href="https://lin.ee/q9afulW" id="draw-479d20bdc029" onclick="markDrawVisited(&#39;draw-479d20bdc029&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-26 獨角刺心（$295）</div><a class="draw-link" href="https://lin.ee/uixtQ7J" id="draw-3c1c97c7b5b0" onclick="markDrawVisited(&#39;draw-3c1c97c7b5b0&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-33 皓戰猛虎（$295）</div><a class="draw-link" href="https://lin.ee/W8dqSOf" id="draw-cfc467c8eda4" onclick="markDrawVisited(&#39;draw-cfc467c8eda4&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-37 雙重極限衝擊戰鬥盤豪華組（$2,750）</div><a class="draw-link" href="https://lin.ee/tlk2QNR" id="draw-d926a8e974de" onclick="markDrawVisited(&#39;draw-d926a8e974de&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-45 武士魂斬（$325）</div><a class="draw-link" href="https://lin.ee/UMIOOkmT" id="draw-5d4ecca594f6" onclick="markDrawVisited(&#39;draw-5d4ecca594f6&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-19 子彈獅鷲（$550）</div><a class="draw-link" href="https://lin.ee/RmJTjQn" id="draw-609a8221ff08" onclick="markDrawVisited(&#39;draw-609a8221ff08&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神（$595）</div><a class="draw-link" href="https://lin.ee/ZtrW6ke" id="draw-426c287631ae" onclick="markDrawVisited(&#39;draw-426c287631ae&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔幽冥改造組（$895）</div><a class="draw-link" href="https://lin.ee/VvzQGlp" id="draw-b4a7b47e1aa8" onclick="markDrawVisited(&#39;draw-b4a7b47e1aa8&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-12 鳳凰閃焰（$350）</div><a class="draw-link" href="https://lin.ee/n87rEJR" id="draw-56e3027857d9" onclick="markDrawVisited(&#39;draw-56e3027857d9&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/OUoa2Ev" id="draw-3d09adba0228" onclick="markDrawVisited(&#39;draw-3d09adba0228&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-01 烈焰飛鳳S（$350）</div><a class="draw-link" href="https://lin.ee/uxugz55" id="draw-17a8c2808787" onclick="markDrawVisited(&#39;draw-17a8c2808787&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-04 銀牙烈虎S（$350）</div><a class="draw-link" href="https://lin.ee/RVMevOZ" id="draw-10862a553a8b" onclick="markDrawVisited(&#39;draw-10862a553a8b&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div></div><div class="draw-city-group" data-draw-city-group="新竹縣"><div class="draw-city" data-draw-city-heading="新竹縣">新竹縣</div><div class="draw-store" data-draw-city="新竹縣"><div class="draw-store-name">Funbox 竹北遠東店</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍3-60F V2（$350）</div><a class="draw-link" href="https://lin.ee/oXP77Qm" id="draw-7934aa3e5e98" onclick="markDrawVisited(&#39;draw-7934aa3e5e98&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-10 極限衝擊戰鬥盤（$850）</div><a class="draw-link" href="https://lin.ee/W7q8ksN" id="draw-7e78a07a7d59" onclick="markDrawVisited(&#39;draw-7e78a07a7d59&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-26 獨角刺心（$295）</div><a class="draw-link" href="https://lin.ee/t39px7A" id="draw-8ba9f6f13ce7" onclick="markDrawVisited(&#39;draw-8ba9f6f13ce7&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-33 皓戰猛虎（$295）</div><a class="draw-link" href="https://lin.ee/Z1oedsf" id="draw-a9dd8270b3c3" onclick="markDrawVisited(&#39;draw-a9dd8270b3c3&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-45 武士魂斬（$325）</div><a class="draw-link" href="https://lin.ee/Q2gUwSd" id="draw-6ee6178b51fc" onclick="markDrawVisited(&#39;draw-6ee6178b51fc&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-11 衝擊龍神 豪華組（$550）</div><a class="draw-link" href="https://lin.ee/8KBl0s8" id="draw-065dfccb936c" onclick="markDrawVisited(&#39;draw-065dfccb936c&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神LF（$595）</div><a class="draw-link" href="https://lin.ee/YAjVHF3" id="draw-9c642eae4ec5" onclick="markDrawVisited(&#39;draw-9c642eae4ec5&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/Pk6JXRW" id="draw-89fe06774429" onclick="markDrawVisited(&#39;draw-89fe06774429&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/ybawIZ1" id="draw-26dc8794feb7" onclick="markDrawVisited(&#39;draw-26dc8794feb7&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-01 烈焰飛鳳S（$350）</div><a class="draw-link" href="https://lin.ee/TQ5vTNk" id="draw-149cdd613fbf" onclick="markDrawVisited(&#39;draw-149cdd613fbf&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-04 銀牙烈虎S（$350）</div><a class="draw-link" href="https://lin.ee/oIIWBGh" id="draw-8ba4d959f1a2" onclick="markDrawVisited(&#39;draw-8ba4d959f1a2&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div></div><div class="draw-city-group" data-draw-city-group="台中市"><div class="draw-city" data-draw-city-heading="台中市">台中市</div><div class="draw-store" data-draw-city="台中市"><div class="draw-store-name">Funbox 台中港三井</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 20:30</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍3-60F V2（$350）</div><a class="draw-link" href="https://lin.ee/T45MJ8f" id="draw-eb3df4442dab" onclick="markDrawVisited(&#39;draw-eb3df4442dab&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-10 極限衝擊戰鬥盤（$850）</div><a class="draw-link" href="https://lin.ee/5wXjFF9" id="draw-c98a85bacc26" onclick="markDrawVisited(&#39;draw-c98a85bacc26&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-18 X旋風發射器（$250）</div><a class="draw-link" href="https://lin.ee/yKL0pwG" id="draw-8d199adb38a2" onclick="markDrawVisited(&#39;draw-8d199adb38a2&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-25 戰鬥陀螺X專業收納包（$850）</div><a class="draw-link" href="https://lin.ee/tVP1tAG" id="draw-f9a320dc6792" onclick="markDrawVisited(&#39;draw-f9a320dc6792&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-30 X發射器改造型握把 (黑紅)（$195）</div><a class="draw-link" href="https://lin.ee/77EHwdT" id="draw-bcc0b11ef6fd" onclick="markDrawVisited(&#39;draw-bcc0b11ef6fd&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-40 發射器(酒紅)（$250）</div><a class="draw-link" href="https://lin.ee/8C3KTYn" id="draw-e887b54c6bd0" onclick="markDrawVisited(&#39;draw-e887b54c6bd0&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-51 旋風發射器 黑綠（$250）</div><a class="draw-link" href="https://lin.ee/ztU0NOd" id="draw-2f77f242f068" onclick="markDrawVisited(&#39;draw-2f77f242f068&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-57 3V3對戰收納盒 黑（$250）</div><a class="draw-link" href="https://lin.ee/7A2qdwJ" id="draw-603a81861ed8" onclick="markDrawVisited(&#39;draw-603a81861ed8&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-02 惡魔戰錘（$395）</div><a class="draw-link" href="https://lin.ee/99LNJYx" id="draw-69af72b5ac1a" onclick="markDrawVisited(&#39;draw-69af72b5ac1a&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神LF（$595）</div><a class="draw-link" href="https://lin.ee/ypginpV" id="draw-d0e193538c7c" onclick="markDrawVisited(&#39;draw-d0e193538c7c&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/tKcUgat" id="draw-34e73ef37059" onclick="markDrawVisited(&#39;draw-34e73ef37059&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/WhqVa84" id="draw-a70ef9350d91" onclick="markDrawVisited(&#39;draw-a70ef9350d91&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="台中市"><div class="draw-store-name">Funbox 廣三SOGO店</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍3-60F V2（$350）</div><a class="draw-link" href="https://lin.ee/RhOq9MT" id="draw-9baabd9640a4" onclick="markDrawVisited(&#39;draw-9baabd9640a4&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-26 獨角刺心（$295）</div><a class="draw-link" href="https://lin.ee/vwLhYfb" id="draw-58608b183f34" onclick="markDrawVisited(&#39;draw-58608b183f34&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-35 隨機強化組Vol.04（$295）</div><a class="draw-link" href="https://lin.ee/9ECer6h" id="draw-5dc839509c21" onclick="markDrawVisited(&#39;draw-5dc839509c21&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-11 衝擊龍神豪華組（$550）</div><a class="draw-link" href="https://lin.ee/91eNlQH" id="draw-9bf3d102b12e" onclick="markDrawVisited(&#39;draw-9bf3d102b12e&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-19 子彈獅鷲（$550）</div><a class="draw-link" href="https://lin.ee/XybrZ2g" id="draw-73e40d08ef6b" onclick="markDrawVisited(&#39;draw-73e40d08ef6b&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神LF（$595）</div><a class="draw-link" href="https://lin.ee/94by55q" id="draw-3127fa0c55ae" onclick="markDrawVisited(&#39;draw-3127fa0c55ae&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/7FEy4nT" id="draw-d354395e7b9a" onclick="markDrawVisited(&#39;draw-d354395e7b9a&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/Te56iHk" id="draw-6d65a3f6ff55" onclick="markDrawVisited(&#39;draw-6d65a3f6ff55&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-18 腕龍鞭打 隨機強化組（$350）</div><a class="draw-link" href="https://lin.ee/nXDPrFf" id="draw-444fc684afc1" onclick="markDrawVisited(&#39;draw-444fc684afc1&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-01 烈焰飛鳳S（$350）</div><a class="draw-link" href="https://lin.ee/PqJKUQu" id="draw-8f53168d6d50" onclick="markDrawVisited(&#39;draw-8f53168d6d50&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-04 銀牙烈虎S（$350）</div><a class="draw-link" href="https://lin.ee/NOzqhRa" id="draw-ab8ee983f584" onclick="markDrawVisited(&#39;draw-ab8ee983f584&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="台中市"><div class="draw-store-name">Funbox 豐原太平洋店</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍3-60F V2（$350）</div><a class="draw-link" href="https://lin.ee/x5Mnd76" id="draw-8c1c5868453f" onclick="markDrawVisited(&#39;draw-8c1c5868453f&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神LF（$595）</div><a class="draw-link" href="https://lin.ee/xcqK2MJ" id="draw-0f3fef9305b5" onclick="markDrawVisited(&#39;draw-0f3fef9305b5&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/SDfhjGG" id="draw-ad0b9b0b431e" onclick="markDrawVisited(&#39;draw-ad0b9b0b431e&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/YL4kdql" id="draw-9737835a0f74" onclick="markDrawVisited(&#39;draw-9737835a0f74&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-04 銀牙烈虎S（$350）</div><a class="draw-link" href="https://lin.ee/QmiHujG" id="draw-f72f87ed5cd6" onclick="markDrawVisited(&#39;draw-f72f87ed5cd6&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="台中市"><div class="draw-store-name">Funbox麗寶一期店</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍（$350）</div><a class="draw-link" href="https://lin.ee/ngzFqq5" id="draw-f8a1fca3c9bd" onclick="markDrawVisited(&#39;draw-f8a1fca3c9bd&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-10 戰鬥盤（$850）</div><a class="draw-link" href="https://lin.ee/vHTh2fr" id="draw-fd88898611b6" onclick="markDrawVisited(&#39;draw-fd88898611b6&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-18 發射器（$250）</div><a class="draw-link" href="https://lin.ee/ZTHaxuMA" id="draw-474ff4328155" onclick="markDrawVisited(&#39;draw-474ff4328155&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-25 收納包（$850）</div><a class="draw-link" href="https://lin.ee/TdJJNdD" id="draw-500f10b9fb07" onclick="markDrawVisited(&#39;draw-500f10b9fb07&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-30 發射器改造握把（$195）</div><a class="draw-link" href="https://lin.ee/RQW1WlZ" id="draw-6f0f048d63f9" onclick="markDrawVisited(&#39;draw-6f0f048d63f9&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-40 發射器（$250）</div><a class="draw-link" href="https://lin.ee/z6eMZzU" id="draw-53a03feb1306" onclick="markDrawVisited(&#39;draw-53a03feb1306&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-51 旋風發射器（$250）</div><a class="draw-link" href="https://lin.ee/WJGwiNg" id="draw-88b83a20c221" onclick="markDrawVisited(&#39;draw-88b83a20c221&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-57 3V3對戰收納盒（$250）</div><a class="draw-link" href="https://lin.ee/5J7epgw" id="draw-4566d24bec4e" onclick="markDrawVisited(&#39;draw-4566d24bec4e&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-02 惡魔戰錘（$395）</div><a class="draw-link" href="https://lin.ee/ZVGzZqL" id="draw-9f773bcc3a85" onclick="markDrawVisited(&#39;draw-9f773bcc3a85&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-19 子彈獅鷲（$550）</div><a class="draw-link" href="https://lin.ee/rVw1u7T" id="draw-d965a8eaa392" onclick="markDrawVisited(&#39;draw-d965a8eaa392&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神（$595）</div><a class="draw-link" href="https://lin.ee/Oo3V5j1" id="draw-17871b8e4495" onclick="markDrawVisited(&#39;draw-17871b8e4495&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/ZpDUuZo" id="draw-e0a3d5f87c45" onclick="markDrawVisited(&#39;draw-e0a3d5f87c45&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/u9Cf9zG" id="draw-1ca4ecf7459c" onclick="markDrawVisited(&#39;draw-1ca4ecf7459c&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="台中市"><div class="draw-store-name">Funbox 台中中友店</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍3-60F V2（$350）</div><a class="draw-link" href="https://lin.ee/945EI9W" id="draw-1b38c3359e63" onclick="markDrawVisited(&#39;draw-1b38c3359e63&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-00 暴風天馬3-70RA（$595）</div><a class="draw-link" href="https://lin.ee/YBUqfLK" id="draw-8384091c4d32" onclick="markDrawVisited(&#39;draw-8384091c4d32&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-26 獨角刺心（$295）</div><a class="draw-link" href="https://lin.ee/pNhZWfLz" id="draw-7d34cbef8e26" onclick="markDrawVisited(&#39;draw-7d34cbef8e26&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-32 寬型極限衝擊戰鬥盤（$1,250）</div><a class="draw-link" href="https://lin.ee/S8vUnc0" id="draw-437d4d8eca1a" onclick="markDrawVisited(&#39;draw-437d4d8eca1a&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-33 皓戰猛虎（$295）</div><a class="draw-link" href="https://lin.ee/PaJzq7K" id="draw-8cba6cbb16c6" onclick="markDrawVisited(&#39;draw-8cba6cbb16c6&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-37 雙重極限衝擊戰鬥盤 豪華組（$2,750）</div><a class="draw-link" href="https://lin.ee/ufz64rZ" id="draw-a448e15f1013" onclick="markDrawVisited(&#39;draw-a448e15f1013&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-57 3V3對戰收納盒 黑（$250）</div><a class="draw-link" href="https://lin.ee/SP2pkLX" id="draw-1af6d1f96cf6" onclick="markDrawVisited(&#39;draw-1af6d1f96cf6&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-02 惡魔戰錘（$395）</div><a class="draw-link" href="https://lin.ee/OUWCEv9" id="draw-ace6210abe4f" onclick="markDrawVisited(&#39;draw-ace6210abe4f&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神LF（$595）</div><a class="draw-link" href="https://lin.ee/qg29KTt" id="draw-a62cb3040e48" onclick="markDrawVisited(&#39;draw-a62cb3040e48&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/sawIsWZ" id="draw-b6876f7e7d7e" onclick="markDrawVisited(&#39;draw-b6876f7e7d7e&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/uKyhKKQ" id="draw-8a56ad39c96c" onclick="markDrawVisited(&#39;draw-8a56ad39c96c&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-01 烈焰飛鳳S（$350）</div><a class="draw-link" href="https://lin.ee/vnyQJ78" id="draw-f2473062b7dd" onclick="markDrawVisited(&#39;draw-f2473062b7dd&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-04 銀牙烈虎S（$350）</div><a class="draw-link" href="https://lin.ee/T2OZYar" id="draw-d9b1da6664e7" onclick="markDrawVisited(&#39;draw-d9b1da6664e7&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div></div><div class="draw-city-group" data-draw-city-group="彰化縣"><div class="draw-city" data-draw-city-heading="彰化縣">彰化縣</div><div class="draw-store" data-draw-city="彰化縣"><div class="draw-store-name">來玩聚-彰化店</div><div class="draw-start">抽選時間：2026/09/04 10:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍3-60F V2（$350）</div><a class="draw-link" href="https://lin.ee/7XcJJo4" id="draw-477a1756985b" onclick="markDrawVisited(&#39;draw-477a1756985b&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-26 獨角刺心（$295）</div><a class="draw-link" href="https://lin.ee/SZOfAYf" id="draw-939f28fc8e4b" onclick="markDrawVisited(&#39;draw-939f28fc8e4b&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-33 皓戰猛虎（$295）</div><a class="draw-link" href="https://lin.ee/pQN4k1f" id="draw-644ac57ccd14" onclick="markDrawVisited(&#39;draw-644ac57ccd14&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-02 惡魔戰錘（$395）</div><a class="draw-link" href="https://lin.ee/o09RTzy" id="draw-ac85b0d591c1" onclick="markDrawVisited(&#39;draw-ac85b0d591c1&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-11 衝擊龍神豪華組（$550）</div><a class="draw-link" href="https://lin.ee/TCXZzJP" id="draw-cab2e0b28bd9" onclick="markDrawVisited(&#39;draw-cab2e0b28bd9&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-19 子彈獅鷲H（$550）</div><a class="draw-link" href="https://lin.ee/87IKYP9" id="draw-22218b29582b" onclick="markDrawVisited(&#39;draw-22218b29582b&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神LF（$595）</div><a class="draw-link" href="https://lin.ee/nB9Vqqv" id="draw-df329fcb2413" onclick="markDrawVisited(&#39;draw-df329fcb2413&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/YR2xt1Z" id="draw-a991f4fa715b" onclick="markDrawVisited(&#39;draw-a991f4fa715b&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/YSQxBoR" id="draw-7fd05ee8a5e8" onclick="markDrawVisited(&#39;draw-7fd05ee8a5e8&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-01 烈焰飛鳳S（$350）</div><a class="draw-link" href="https://lin.ee/VqWZhZ5" id="draw-a951090061f8" onclick="markDrawVisited(&#39;draw-a951090061f8&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-04 銀牙烈虎S（$350）</div><a class="draw-link" href="https://lin.ee/rD7kipo" id="draw-7ae63c9de63f" onclick="markDrawVisited(&#39;draw-7ae63c9de63f&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="彰化縣"><div class="draw-store-name">來玩聚-員林店</div><div class="draw-start">抽選時間：2026/09/04 10:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍3-60F V2（$350）</div><a class="draw-link" href="https://lin.ee/ZKX159K" id="draw-8aed75f0e176" onclick="markDrawVisited(&#39;draw-8aed75f0e176&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神LF（$595）</div><a class="draw-link" href="https://lin.ee/vuLmnJJ" id="draw-3580b3fe7038" onclick="markDrawVisited(&#39;draw-3580b3fe7038&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/tIEVifl" id="draw-c550763137f4" onclick="markDrawVisited(&#39;draw-c550763137f4&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/vJLGMpQ" id="draw-a972eed78b62" onclick="markDrawVisited(&#39;draw-a972eed78b62&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div></div><div class="draw-city-group" data-draw-city-group="雲林縣"><div class="draw-city" data-draw-city-heading="雲林縣">雲林縣</div><div class="draw-store" data-draw-city="雲林縣"><div class="draw-store-name">來玩聚斗六店</div><div class="draw-start">抽選時間：2026/09/04 10:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍3-60F V2（$350）</div><a class="draw-link" href="https://lin.ee/RRZW8v7" id="draw-68cabffb6139" onclick="markDrawVisited(&#39;draw-68cabffb6139&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神LF（$595）</div><a class="draw-link" href="https://lin.ee/ujJuXj0" id="draw-aa772bd517c5" onclick="markDrawVisited(&#39;draw-aa772bd517c5&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/N9ztcQs" id="draw-531494899386" onclick="markDrawVisited(&#39;draw-531494899386&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/ny8t5uU" id="draw-f2388f111cac" onclick="markDrawVisited(&#39;draw-f2388f111cac&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div></div><div class="draw-city-group" data-draw-city-group="嘉義市"><div class="draw-city" data-draw-city-heading="嘉義市">嘉義市</div><div class="draw-store" data-draw-city="嘉義市"><div class="draw-store-name">Funbox Toys-嘉義遠東店</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 20:30</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍（$350）</div><a class="draw-link" href="https://lin.ee/NoSbfkR" id="draw-a83e650786d3" onclick="markDrawVisited(&#39;draw-a83e650786d3&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神（$595）</div><a class="draw-link" href="https://lin.ee/o3NsYxR" id="draw-684e03a682e5" onclick="markDrawVisited(&#39;draw-684e03a682e5&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/pIJWrfq" id="draw-8184508992a0" onclick="markDrawVisited(&#39;draw-8184508992a0&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/oM6CRPO" id="draw-1e3fa4860953" onclick="markDrawVisited(&#39;draw-1e3fa4860953&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="嘉義市"><div class="draw-store-name">Funbox 嘉義三越店</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍3-60F V2（$350）</div><a class="draw-link" href="https://lin.ee/TSZ5FQE" id="draw-c06558a20221" onclick="markDrawVisited(&#39;draw-c06558a20221&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神LF（$595）</div><a class="draw-link" href="https://lin.ee/U2KWNuL" id="draw-982011dada99" onclick="markDrawVisited(&#39;draw-982011dada99&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/8BJX2yK" id="draw-19ab5c8e8a9a" onclick="markDrawVisited(&#39;draw-19ab5c8e8a9a&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/qqqDOUZ" id="draw-56749817fc8f" onclick="markDrawVisited(&#39;draw-56749817fc8f&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div></div><div class="draw-city-group" data-draw-city-group="台南市"><div class="draw-city" data-draw-city-heading="台南市">台南市</div><div class="draw-store" data-draw-city="台南市"><div class="draw-store-name">funbox 台南新天地</div><div class="draw-start">抽選日期：2026/09/04~2026/09/05</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-45 武士魂斬（$325）</div><a class="draw-link" href="https://lin.ee/u4fiNfk" id="draw-dfce661994fe" onclick="markDrawVisited(&#39;draw-dfce661994fe&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-02 惡魔戰錘（$395）</div><a class="draw-link" href="https://lin.ee/Sl3A2uA" id="draw-db5ff240052e" onclick="markDrawVisited(&#39;draw-db5ff240052e&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-03 魔導神杖（$295）</div><a class="draw-link" href="https://lin.ee/YEGguuP" id="draw-30d047469c57" onclick="markDrawVisited(&#39;draw-30d047469c57&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-19 子彈獅鷲H（$550）</div><a class="draw-link" href="https://lin.ee/5dtP2gm" id="draw-8cffb824d547" onclick="markDrawVisited(&#39;draw-8cffb824d547&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀戰神（$595）</div><a class="draw-link" href="https://lin.ee/V15nma7" id="draw-68300e987497" onclick="markDrawVisited(&#39;draw-68300e987497&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/SQvSNiU" id="draw-b992023a42f8" onclick="markDrawVisited(&#39;draw-b992023a42f8&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-12 鳳凰閃焰（$350）</div><a class="draw-link" href="https://lin.ee/Q3pRqMb" id="draw-e949af2dea19" onclick="markDrawVisited(&#39;draw-e949af2dea19&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/UHT7qrf" id="draw-f9fa9464af3d" onclick="markDrawVisited(&#39;draw-f9fa9464af3d&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-01 烈焰飛鳳S（$350）</div><a class="draw-link" href="https://lin.ee/Skh4K4R" id="draw-12f9d6219cf7" onclick="markDrawVisited(&#39;draw-12f9d6219cf7&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-04 銀牙烈虎S（$350）</div><a class="draw-link" href="https://lin.ee/Sbbc7b3" id="draw-035000bd8a44" onclick="markDrawVisited(&#39;draw-035000bd8a44&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="台南市"><div class="draw-store-name">Funbox 台南三井店</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 20:30</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍（$350）</div><a class="draw-link" href="https://lin.ee/5MB46Qa" id="draw-ad0d94c9bf8b" onclick="markDrawVisited(&#39;draw-ad0d94c9bf8b&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-11 衝擊龍神豪華組（$550）</div><a class="draw-link" href="https://lin.ee/SJISlmx" id="draw-9c137db0d35a" onclick="markDrawVisited(&#39;draw-9c137db0d35a&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/5GC8Xm0" id="draw-7b49487798b2" onclick="markDrawVisited(&#39;draw-7b49487798b2&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-18 腕龍鞭打隨機強化組（$350）</div><a class="draw-link" href="https://lin.ee/XrYFXZU" id="draw-15ebbe73cfb1" onclick="markDrawVisited(&#39;draw-15ebbe73cfb1&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="台南市"><div class="draw-store-name">Funbox Toys-台南南紡店</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍3-60F V2（$350）</div><a class="draw-link" href="https://lin.ee/p81NHiP" id="draw-be2326d8de04" onclick="markDrawVisited(&#39;draw-be2326d8de04&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-00 暴風天馬3-70RA（$595）</div><a class="draw-link" href="https://lin.ee/rHnY56d" id="draw-58e9776d1f11" onclick="markDrawVisited(&#39;draw-58e9776d1f11&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-26 獨角刺心（$295）</div><a class="draw-link" href="https://lin.ee/yuuhvBz" id="draw-d3661b04ce5c" onclick="markDrawVisited(&#39;draw-d3661b04ce5c&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-33 皓戰猛虎（$295）</div><a class="draw-link" href="https://lin.ee/8HVSpxQ" id="draw-28ded2d0a7f7" onclick="markDrawVisited(&#39;draw-28ded2d0a7f7&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-37 雙重極限衝擊戰鬥盤 豪華組（$2,750）</div><a class="draw-link" href="https://lin.ee/QajWDao" id="draw-6731fa745a6c" onclick="markDrawVisited(&#39;draw-6731fa745a6c&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-45 武士魂斬（$325）</div><a class="draw-link" href="https://lin.ee/wH7tTAW" id="draw-959d407fb616" onclick="markDrawVisited(&#39;draw-959d407fb616&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-02 惡魔戰錘（$395）</div><a class="draw-link" href="https://lin.ee/O5JzpAd" id="draw-89c6f6e4b65a" onclick="markDrawVisited(&#39;draw-89c6f6e4b65a&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-19 子彈獅鷲H（$550）</div><a class="draw-link" href="https://lin.ee/uKhH03c" id="draw-785546637b7e" onclick="markDrawVisited(&#39;draw-785546637b7e&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神LF（$595）</div><a class="draw-link" href="https://lin.ee/zWD4896" id="draw-05f5af93d7cc" onclick="markDrawVisited(&#39;draw-05f5af93d7cc&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/RzAR0WX" id="draw-1282925eee40" onclick="markDrawVisited(&#39;draw-1282925eee40&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/SCjf8Pt" id="draw-2c26179a10a7" onclick="markDrawVisited(&#39;draw-2c26179a10a7&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-18 腕龍鞭打 隨機強化組（$350）</div><a class="draw-link" href="https://lin.ee/T5PanVd" id="draw-f1eaca809160" onclick="markDrawVisited(&#39;draw-f1eaca809160&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-01 烈焰飛鳳S（$350）</div><a class="draw-link" href="https://lin.ee/yTHSS03" id="draw-aa6ddfdf0caa" onclick="markDrawVisited(&#39;draw-aa6ddfdf0caa&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-04 銀牙烈虎S（$350）</div><a class="draw-link" href="https://lin.ee/ULfcxtt" id="draw-408dd7499125" onclick="markDrawVisited(&#39;draw-408dd7499125&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="台南市"><div class="draw-store-name">FUNBOX 台南遠百</div><div class="draw-start">抽選日期：2026/09/04~2026/09/05</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍3-60F V2（$350）</div><a class="draw-link" href="https://lin.ee/WAmUxCJ" id="draw-1b489109e36c" onclick="markDrawVisited(&#39;draw-1b489109e36c&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/n8lxSgq" id="draw-693e11584f12" onclick="markDrawVisited(&#39;draw-693e11584f12&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/9OdIzi6" id="draw-5017d3d4fbb7" onclick="markDrawVisited(&#39;draw-5017d3d4fbb7&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="台南市"><div class="draw-store-name">來玩聚-新仁店</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 20:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍（$350）</div><a class="draw-link" href="https://lin.ee/qBNBah4" id="draw-5c337498153a" onclick="markDrawVisited(&#39;draw-5c337498153a&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/z4Xr29Y" id="draw-29a4852a57bf" onclick="markDrawVisited(&#39;draw-29a4852a57bf&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-01 烈焰飛鳳S（$350）</div><a class="draw-link" href="https://lin.ee/paNzbYe" id="draw-eccd49458c03" onclick="markDrawVisited(&#39;draw-eccd49458c03&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div></div><div class="draw-city-group" data-draw-city-group="高雄市"><div class="draw-city" data-draw-city-heading="高雄市">高雄市</div><div class="draw-store" data-draw-city="高雄市"><div class="draw-store-name">鳳山來玩聚</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍（$350）</div><a class="draw-link" href="https://lin.ee/somWdT3" id="draw-24fe32d133cc" onclick="markDrawVisited(&#39;draw-24fe32d133cc&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀女武神（$595）</div><a class="draw-link" href="https://lin.ee/O4VfVqx" id="draw-713c64c45b5d" onclick="markDrawVisited(&#39;draw-713c64c45b5d&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/ssEJkSe" id="draw-51366a61304c" onclick="markDrawVisited(&#39;draw-51366a61304c&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/RktIzwz" id="draw-c0ec449d77f5" onclick="markDrawVisited(&#39;draw-c0ec449d77f5&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="高雄市"><div class="draw-store-name">funbox大魯閣新光</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍 3-60FV2（$350）</div><a class="draw-link" href="https://lin.ee/sNFUKbu" id="draw-14d85599a912" onclick="markDrawVisited(&#39;draw-14d85599a912&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀女武神 LF（$595）</div><a class="draw-link" href="https://lin.ee/qFCWjG4" id="draw-fdb770520dd9" onclick="markDrawVisited(&#39;draw-fdb770520dd9&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/7W178Rr" id="draw-c10d2eed65ab" onclick="markDrawVisited(&#39;draw-c10d2eed65ab&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="高雄市"><div class="draw-store-name">Funbox 高雄大立店</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 20:30</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-10 極限衝擊戰鬥盤（$850）</div><a class="draw-link" href="https://lin.ee/ZUnAWhg" id="draw-3911852d7269" onclick="markDrawVisited(&#39;draw-3911852d7269&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-18 旋風發射器（$250）</div><a class="draw-link" href="https://lin.ee/VBUblsr" id="draw-57b77ecaf7a5" onclick="markDrawVisited(&#39;draw-57b77ecaf7a5&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-25 戰鬥陀螺專業收納包（$850）</div><a class="draw-link" href="https://lin.ee/tQ335Ei" id="draw-cf9eefa63ae3" onclick="markDrawVisited(&#39;draw-cf9eefa63ae3&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-30 發射器改造型握把(黑紅)（$195）</div><a class="draw-link" href="https://lin.ee/Prwl6sA" id="draw-753daf9c0430" onclick="markDrawVisited(&#39;draw-753daf9c0430&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-57 3v3對戰收納盒 黑（$250）</div><a class="draw-link" href="https://lin.ee/UrKx6l6" id="draw-88990bb35378" onclick="markDrawVisited(&#39;draw-88990bb35378&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神（$595）</div><a class="draw-link" href="https://lin.ee/PNfiHFIP" id="draw-3ff9434a58da" onclick="markDrawVisited(&#39;draw-3ff9434a58da&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/XugP5r2" id="draw-7b5b153684c9" onclick="markDrawVisited(&#39;draw-7b5b153684c9&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/pzaSLnl" id="draw-6f396e44a6d8" onclick="markDrawVisited(&#39;draw-6f396e44a6d8&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="高雄市"><div class="draw-store-name">Funbox -夢時代店</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍3-60F V2（$350）</div><a class="draw-link" href="https://lin.ee/oFyah9u" id="draw-38e25508d170" onclick="markDrawVisited(&#39;draw-38e25508d170&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神LF（$595）</div><a class="draw-link" href="https://lin.ee/Nxqnbx5" id="draw-cf85b9afbf24" onclick="markDrawVisited(&#39;draw-cf85b9afbf24&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-12 鳳凰閃焰（$350）</div><a class="draw-link" href="https://lin.ee/nGWR09K" id="draw-e4731fa8aba8" onclick="markDrawVisited(&#39;draw-e4731fa8aba8&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/P9fVJdE" id="draw-b559cadb8736" onclick="markDrawVisited(&#39;draw-b559cadb8736&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="高雄市"><div class="draw-store-name">Funbox-漢神巨蛋店</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍3-60F V2（$350）</div><a class="draw-link" href="https://lin.ee/oQKPtS8" id="draw-5566efdff1db" onclick="markDrawVisited(&#39;draw-5566efdff1db&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-37 雙重極限衝擊戰鬥盤豪華組（$2,750）</div><a class="draw-link" href="https://lin.ee/ZbFrmNk" id="draw-0c1a13ad328f" onclick="markDrawVisited(&#39;draw-0c1a13ad328f&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神LF（$595）</div><a class="draw-link" href="https://lin.ee/P6ltc6D6" id="draw-ce0829060e10" onclick="markDrawVisited(&#39;draw-ce0829060e10&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-12 鳳凰閃焰（$350）</div><a class="draw-link" href="https://lin.ee/QwByvhE" id="draw-9f33639c396d" onclick="markDrawVisited(&#39;draw-9f33639c396d&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/WWR41GV" id="draw-cbe1d60d7009" onclick="markDrawVisited(&#39;draw-cbe1d60d7009&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="高雄市"><div class="draw-store-name">來玩聚-新楠店</div><div class="draw-start">抽選時間：2026/09/04 10:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍V2（$350）</div><a class="draw-link" href="https://lin.ee/rbePBBj" id="draw-1077d3007af5" onclick="markDrawVisited(&#39;draw-1077d3007af5&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-26 獨角刺心（$295）</div><a class="draw-link" href="https://lin.ee/63ZT7vI" id="draw-3075ea058f58" onclick="markDrawVisited(&#39;draw-3075ea058f58&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神LF（$595）</div><a class="draw-link" href="https://lin.ee/qJ5o20i" id="draw-b59215864654" onclick="markDrawVisited(&#39;draw-b59215864654&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔幽冥改造組（$895）</div><a class="draw-link" href="https://lin.ee/yvcElyIT" id="draw-68d74559403b" onclick="markDrawVisited(&#39;draw-68d74559403b&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/5HzMX8D" id="draw-46aac804954b" onclick="markDrawVisited(&#39;draw-46aac804954b&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-01 烈焰飛鳳S（$350）</div><a class="draw-link" href="https://lin.ee/sT5p3Au" id="draw-5e689f91b194" onclick="markDrawVisited(&#39;draw-5e689f91b194&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-04 銀牙烈虎S（$350）</div><a class="draw-link" href="https://lin.ee/7GwqTnP" id="draw-1675480dcef8" onclick="markDrawVisited(&#39;draw-1675480dcef8&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="高雄市"><div class="draw-store-name">Funbox-高雄漢神店</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍3-60FV2（$350）</div><a class="draw-link" href="https://lin.ee/StMmmLn" id="draw-52bdef8863a4" onclick="markDrawVisited(&#39;draw-52bdef8863a4&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神 LF（$595）</div><a class="draw-link" href="https://lin.ee/UGl6zqC" id="draw-b299d4710c70" onclick="markDrawVisited(&#39;draw-b299d4710c70&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/596HcyS" id="draw-fb5180a5cb8d" onclick="markDrawVisited(&#39;draw-fb5180a5cb8d&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="高雄市"><div class="draw-store-name">Funbox高雄sogo店</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍 3-6F V2（$350）</div><a class="draw-link" href="https://lin.ee/W7INUo3" id="draw-7afc7eab6ade" onclick="markDrawVisited(&#39;draw-7afc7eab6ade&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/PZS71MA" id="draw-f5c21314da09" onclick="markDrawVisited(&#39;draw-f5c21314da09&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div></div><div class="draw-city-group" data-draw-city-group="屏東縣"><div class="draw-city" data-draw-city-heading="屏東縣">屏東縣</div><div class="draw-store" data-draw-city="屏東縣"><div class="draw-store-name">funbox屏東太平洋</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍3-60F V2（$350）</div><a class="draw-link" href="https://lin.ee/shYffrl" id="draw-5b59848757e8" onclick="markDrawVisited(&#39;draw-5b59848757e8&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神LF（$595）</div><a class="draw-link" href="https://lin.ee/Q3wsLGe" id="draw-4ac5907e6dea" onclick="markDrawVisited(&#39;draw-4ac5907e6dea&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/s0rB9dT" id="draw-77b8269a5e66" onclick="markDrawVisited(&#39;draw-77b8269a5e66&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/qqtB3oA" id="draw-98d0e7511dc6" onclick="markDrawVisited(&#39;draw-98d0e7511dc6&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div><div class="draw-store" data-draw-city="屏東縣"><div class="draw-store-name">Funbox 屏東環球店</div><div class="draw-start">抽選時間：2026/09/04 11:00~2026/09/05 21:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍3-60F V2（$350）</div><a class="draw-link" href="https://lin.ee/n08Wj10" id="draw-bb71dc6e2654" onclick="markDrawVisited(&#39;draw-bb71dc6e2654&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神（$595）</div><a class="draw-link" href="https://lin.ee/Wz5MtDq" id="draw-706b29217af1" onclick="markDrawVisited(&#39;draw-706b29217af1&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/t5Vhfj5" id="draw-6c4e2ea2ae19" onclick="markDrawVisited(&#39;draw-6c4e2ea2ae19&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/XEL6JmL" id="draw-3a4f75c26e52" onclick="markDrawVisited(&#39;draw-3a4f75c26e52&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div></div><div class="draw-city-group" data-draw-city-group="宜蘭縣"><div class="draw-city" data-draw-city-heading="宜蘭縣">宜蘭縣</div><div class="draw-store" data-draw-city="宜蘭縣"><div class="draw-store-name">Funbox 宜蘭新月店</div><div class="draw-start">抽選開始：2026/09/04 11:00</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍3-60F V2（$350）</div><a class="draw-link" href="https://lin.ee/zBADrxA" id="draw-c9059d009bf4" onclick="markDrawVisited(&#39;draw-c9059d009bf4&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-00 暴風天馬3-70RA（$350）</div><a class="draw-link" href="https://lin.ee/q22Xnoi" id="draw-cfb82175934f" onclick="markDrawVisited(&#39;draw-cfb82175934f&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-26 獨角刺心（$295）</div><a class="draw-link" href="https://lin.ee/PhWqcc0" id="draw-6149b04d789e" onclick="markDrawVisited(&#39;draw-6149b04d789e&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-33 皓戰猛虎（$295）</div><a class="draw-link" href="https://lin.ee/Vp4aUiB" id="draw-1a7161c1ecaf" onclick="markDrawVisited(&#39;draw-1a7161c1ecaf&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-50 天堂日輪 隨機強化組（$350）</div><a class="draw-link" href="https://lin.ee/7UbdwSO" id="draw-d7693204f9ab" onclick="markDrawVisited(&#39;draw-d7693204f9ab&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-19 子彈獅鷲H（$550）</div><a class="draw-link" href="https://lin.ee/UVlBzJmk" id="draw-7766ce204265" onclick="markDrawVisited(&#39;draw-7766ce204265&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神LF（$595）</div><a class="draw-link" href="https://lin.ee/r4EoEPI" id="draw-f45a649d6a77" onclick="markDrawVisited(&#39;draw-f45a649d6a77&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔冥界改造組（$895）</div><a class="draw-link" href="https://lin.ee/WfiQkkY" id="draw-ee6a6ff6891e" onclick="markDrawVisited(&#39;draw-ee6a6ff6891e&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/TvWlXi0" id="draw-c141200b5275" onclick="markDrawVisited(&#39;draw-c141200b5275&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-18 腕龍鞭打 隨機強化組（$350）</div><a class="draw-link" href="https://lin.ee/o2QZhWI" id="draw-fa998be88a2d" onclick="markDrawVisited(&#39;draw-fa998be88a2d&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-01 烈焰飛鳳S（$350）</div><a class="draw-link" href="https://lin.ee/r9MQCqb" id="draw-efbb529bad75" onclick="markDrawVisited(&#39;draw-efbb529bad75&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-04 銀牙烈虎S（$350）</div><a class="draw-link" href="https://lin.ee/90DcANj" id="draw-3c3e73722871" onclick="markDrawVisited(&#39;draw-3c3e73722871&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div></div><div class="draw-city-group" data-draw-city-group="台東縣"><div class="draw-city" data-draw-city-heading="台東縣">台東縣</div><div class="draw-store" data-draw-city="台東縣"><div class="draw-store-name">Funbox 台東秀泰店</div><div class="draw-start">抽選日期：2026/09/04~2026/09/05</div><div class="draw-items"><div class="draw-item"><div class="draw-product">BX-00 蒼龍神劍 3-60F V2（$350）</div><a class="draw-link" href="https://lin.ee/PxecvZO" id="draw-d324990ebc5d" onclick="markDrawVisited(&#39;draw-d324990ebc5d&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-26 獨角刺心（$295）</div><a class="draw-link" href="https://lin.ee/oLqgoyM" id="draw-0c3f6efb99f9" onclick="markDrawVisited(&#39;draw-0c3f6efb99f9&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-33 皓戰猛虎（$295）</div><a class="draw-link" href="https://lin.ee/Z2K2FV0" id="draw-5e094d55f65a" onclick="markDrawVisited(&#39;draw-5e094d55f65a&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-35 隨機強化組 Vol.04（$295）</div><a class="draw-link" href="https://lin.ee/6mhTk9K" id="draw-c584d0d95006" onclick="markDrawVisited(&#39;draw-c584d0d95006&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BX-45 武士魂斬（$325）</div><a class="draw-link" href="https://lin.ee/vtj8HYW" id="draw-ab47ad8ddf50" onclick="markDrawVisited(&#39;draw-ab47ad8ddf50&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-02 惡魔戰鎚（$395）</div><a class="draw-link" href="https://lin.ee/z8C63dF" id="draw-d891b6f29e54" onclick="markDrawVisited(&#39;draw-d891b6f29e54&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-11 衝擊龍神 豪華組（$550）</div><a class="draw-link" href="https://lin.ee/xlHg3Hb" id="draw-364143ebe59e" onclick="markDrawVisited(&#39;draw-364143ebe59e&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-19 子彈獅鷲（$550）</div><a class="draw-link" href="https://lin.ee/pZaZ0gp" id="draw-5cd3ae31a7cf" onclick="markDrawVisited(&#39;draw-5cd3ae31a7cf&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-20 榮耀武神 LF（$595）</div><a class="draw-link" href="https://lin.ee/rbMX4MmW" id="draw-4192302ed103" onclick="markDrawVisited(&#39;draw-4192302ed103&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">UX-21 惡魔界限改造組（$895）</div><a class="draw-link" href="https://lin.ee/NafDqhz" id="draw-bb1ddcbe9b8e" onclick="markDrawVisited(&#39;draw-bb1ddcbe9b8e&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-13 龍王閃擊（$495）</div><a class="draw-link" href="https://lin.ee/OYapa7T" id="draw-a026a73f6500" onclick="markDrawVisited(&#39;draw-a026a73f6500&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">CX-18 腕龍隨機強化組（$350）</div><a class="draw-link" href="https://lin.ee/6v3nifek" id="draw-45f1f9a615fb" onclick="markDrawVisited(&#39;draw-45f1f9a615fb&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-01 烈焰飛鳳（$350）</div><a class="draw-link" href="https://lin.ee/xLRQmB44" id="draw-e3bf6a10d55c" onclick="markDrawVisited(&#39;draw-e3bf6a10d55c&#39;)" rel="noopener" target="_blank">抽獎</a></div><div class="draw-item"><div class="draw-product">BXG-04 銀牙烈虎 S（$350）</div><a class="draw-link" href="https://lin.ee/Sz9eBXS" id="draw-478082d9f20b" onclick="markDrawVisited(&#39;draw-478082d9f20b&#39;)" rel="noopener" target="_blank">抽獎</a></div></div></div></div></div></div>
 <script>
-const DATA=JSON.parse(document.getElementById("beyblade-data").textContent);const MODE_LABELS={code:"\u4ee3\u865f",name:"\u540d\u7a31",ratchet:"\u56fa\u9396",bit:"\u8ef8\u5fc3"};const PLACEHOLDERS={code:"\u8f38\u5165 CX-18\u3001BX-50-01\u3001UX-21",name:"\u8f38\u5165 \u8155\u9f8d\u3001\u84bc\u9f8d\u3001\u9a0e\u58eb",ratchet:"\u8f38\u5165 5-70\u30013-60\u30011-80",bit:"\u8f38\u5165 NR\u3001T\u3001K\u3001LF"};const POPULAR={code:["CX-18","CX-17","BX-50","UX-21"],name:["\u8155\u9f8d","\u84bc\u9f8d","\u9a0e\u58eb","\u9cf3\u51f0"],ratchet:["3-60","5-70","4-60","1-80"],bit:["NR","T","K","LF"]};const state={mode:"code",query:""};const input=document.getElementById("searchInput"),clearButton=document.getElementById("clearButton"),results=document.getElementById("results"),statusText=document.getElementById("statusText"),quickFilters=document.getElementById("quickFilters"),totalCount=document.getElementById("totalCount");totalCount.textContent=DATA.length;function normalize(value){return String(value||"").trim().toLocaleUpperCase()}function matches(row,mode,query){if(!query)return true;const needle=normalize(query),value=normalize(row[mode]);if(mode==="bit")return value===needle;if(mode==="ratchet")return value===needle||value.includes(needle);return value.includes(needle)}function escapeHtml(value){return String(value).replace(/[&<>"]/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[char]))}function highlight(value,query){const text=String(value||"");if(!query)return escapeHtml(text||"-");const index=normalize(text).indexOf(normalize(query));if(index<0)return escapeHtml(text||"-");const end=index+String(query).trim().length;return escapeHtml(text.slice(0,index))+"<mark>"+escapeHtml(text.slice(index,end))+"</mark>"+escapeHtml(text.slice(end))}function renderQuickFilters(){quickFilters.innerHTML=POPULAR[state.mode].map(item=>`<button class="chip" type="button" data-value="${escapeHtml(item)}">${escapeHtml(item)}</button>`).join("")}function render(){const filtered=DATA.filter(row=>matches(row,state.mode,state.query));const queryLabel=state.query?`\u300c${escapeHtml(state.query)}\u300d`:"\u5168\u90e8";statusText.innerHTML=state.query?`${MODE_LABELS[state.mode]}\u641c\u5c0b ${queryLabel}\uff1a${filtered.length} \u7b46`:`\u986f\u793a\u5168\u90e8\u8cc7\u6599\uff1a${filtered.length} \u7b46`;if(!filtered.length){results.classList.remove("compact");results.innerHTML=`<div class="empty-state">\u627e\u4e0d\u5230\u7b26\u5408 ${queryLabel} \u7684\u9640\u87ba\u8cc7\u6599</div>`;return}results.classList.toggle("compact",filtered.length>8);results.innerHTML=filtered.map(row=>`<article class="bey-card"><div class="card-head"><span class="code">${highlight(row.code,state.mode==="code"?state.query:"")}</span><h2 class="name">${highlight(row.name,state.mode==="name"?state.query:"")}</h2></div><div class="specs"><div class="spec"><span>\u56fa\u9396</span><strong>${highlight(row.ratchet,state.mode==="ratchet"?state.query:"")}</strong></div><div class="spec"><span>\u8ef8\u5fc3</span><strong>${highlight(row.bit,state.mode==="bit"?state.query:"")}</strong></div></div></article>`).join("")}function setMode(mode){state.mode=mode;input.placeholder=PLACEHOLDERS[mode];document.querySelectorAll(".mode-tab").forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.mode===mode)));renderQuickFilters();render()}document.querySelectorAll(".mode-tab").forEach(button=>button.addEventListener("click",()=>setMode(button.dataset.mode)));input.addEventListener("input",()=>{state.query=input.value;render()});clearButton.addEventListener("click",()=>{input.value="";state.query="";input.focus();render()});quickFilters.addEventListener("click",event=>{const button=event.target.closest("button[data-value]");if(!button)return;input.value=button.dataset.value;state.query=button.dataset.value;input.focus();render()});renderQuickFilters();render();
+
+        function showPage(page, btnElement) {
+            document.querySelectorAll('.page-tab').forEach(btn => btn.classList.remove('active'));
+            if (btnElement) btnElement.classList.add('active');
+
+            const storesTitle = document.getElementById('stores-title');
+            const storesSubtitle = document.getElementById('stores-subtitle');
+            const filter = document.querySelector('.filter-btn-group');
+            const storeGrid = document.getElementById('storeGrid');
+            const draws = document.getElementById('page-draws');
+
+            if (page === 'draws') {
+                storesTitle.style.display = 'none';
+                storesSubtitle.style.display = 'none';
+                filter.style.display = 'none';
+                storeGrid.style.display = 'none';
+                draws.style.display = 'block';
+                // 縣市篩選由 window.onload / 使用者點擊時處理，
+                // 這裡不要強制切回「全部」，否則重新整理會覆蓋已記住的縣市。
+            } else {
+                storesTitle.style.display = '';
+                storesSubtitle.style.display = '';
+                filter.style.display = '';
+                storeGrid.style.display = '';
+                draws.style.display = 'none';
+            }
+        }
+
+        function markDrawVisited(id) {
+            const btn = document.getElementById(id);
+            if (btn) {
+                btn.classList.add('clicked');
+                let visited = JSON.parse(localStorage.getItem('visited_draw_links') || '[]');
+                if (!visited.includes(id)) {
+                    visited.push(id);
+                    localStorage.setItem('visited_draw_links', JSON.stringify(visited));
+                }
+            }
+        }
+
+        function restoreDrawVisited() {
+            let visited = JSON.parse(localStorage.getItem('visited_draw_links') || '[]');
+            visited.forEach(id => {
+                const btn = document.getElementById(id);
+                if (btn) btn.classList.add('clicked');
+            });
+        }
+
+        function filterDrawRegion(region, btnElement) {
+            document.querySelectorAll('#page-draws .draw-filter-btn-group .filter-btn')
+                .forEach(btn => btn.classList.remove('active'));
+            if (btnElement) btnElement.classList.add('active');
+
+            document.querySelectorAll('#page-draws .draw-city-group').forEach(group => {
+                const city = group.getAttribute('data-draw-city-group');
+                group.style.display = (region === 'all' || city === region) ? '' : 'none';
+            });
+
+            // 記住上次選擇的縣市，重新整理後維持原本位置。
+            try {
+                localStorage.setItem('funbox_selected_draw_region', region);
+            } catch (e) {}
+        }
+
+        function filterRegion(region, btnElement) {
+            document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+            btnElement.classList.add('active');
+
+            const cards = document.querySelectorAll('.card');
+            cards.forEach(card => {
+                if (region === 'all' || card.getAttribute('data-region') === region) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        function markVisited(id) {
+            const btn = document.getElementById('btn-' + id);
+            if (btn) {
+                btn.classList.add('clicked');
+                let visited = JSON.parse(localStorage.getItem('visited_lines') || '[]');
+                if (!visited.includes(id)) {
+                    visited.push(id);
+                    localStorage.setItem('visited_lines', JSON.stringify(visited));
+                }
+            }
+        }
+
+        window.onload = function() {
+            showPage('draws', document.querySelectorAll('.page-tab')[0]);
+
+            // 重新整理後恢復上次選擇的縣市，而不是每次都回到「全部」。
+            let savedRegion = 'all';
+            try {
+                savedRegion = localStorage.getItem('funbox_selected_draw_region') || 'all';
+            } catch (e) {}
+
+            const drawButtons = document.querySelectorAll('#page-draws .draw-filter-btn-group .filter-btn');
+            let savedButton = null;
+            drawButtons.forEach(btn => {
+                const match = btn.getAttribute('onclick') || '';
+                if (match.includes("'" + savedRegion + "'")) {
+                    savedButton = btn;
+                }
+            });
+
+            if (!savedButton) {
+                savedRegion = 'all';
+                savedButton = document.querySelector('#page-draws .draw-filter-btn-group .filter-btn');
+            }
+            filterDrawRegion(savedRegion, savedButton);
+
+            let visited = JSON.parse(localStorage.getItem('visited_lines') || '[]');
+            visited.forEach(id => {
+                const btn = document.getElementById('btn-' + id);
+                if (btn) btn.classList.add('clicked');
+            });
+            restoreDrawVisited();
+        };
+    </script>
+<script>
+/* ===== Funbox 連續抽選模式：依商品開始時間自動判斷 ===== */
+(function () {
+    "use strict";
+
+    var DRAWN_KEY = "funbox_continuous_draw_v9_drawn";
+    // 將舊版「已變灰／已點過」的抽獎按鈕同步到快速抽選紀錄。
+    // 同一個網址下，換 HTML 不會清掉 localStorage；這裡把舊紀錄補進新的 DRAWN_KEY。
+    function migrateLegacyDrawnRecords() {
+        var map = drawnMap();
+        var changed = false;
+
+        document.querySelectorAll("#page-draws .draw-item").forEach(function (itemEl) {
+            var linkEl = itemEl.querySelector(".draw-link");
+            if (!linkEl) return;
+
+            var href = linkEl.href || "";
+            if (!href) return;
+
+            // 舊版按鈕已經是灰色，或保留了 clicked 狀態，就視為以前抽過。
+            var computed = window.getComputedStyle(linkEl);
+            var bg = (computed.backgroundColor || "").replace(/\s/g, "");
+            var isLegacyGray =
+                linkEl.classList.contains("clicked") ||
+                linkEl.classList.contains("quick-drawn") ||
+                bg === "rgb(160,160,160)" ||
+                bg === "rgb(169,169,169)" ||
+                bg === "rgb(217,217,217)";
+
+            if (isLegacyGray && !map[href]) {
+                map[href] = true;
+                changed = true;
+            }
+        });
+
+        if (changed) {
+            writeJson(DRAWN_KEY, map);
+        }
+
+        return changed;
+    }
+
+    var stores = [];
+    var currentCity = "all";
+    var currentKeyword = "";
+    var currentItem = null;
+
+    /* ===== 品項關鍵字（模糊比對） ===== */
+    function pkNormalize(text) {
+        return (text || "")
+            .toLowerCase()
+            .replace(/[\s\u3000\-_\uFF0D\u2013\u2014\u30FB\u00B7]/g, "");
+    }
+
+    function pkTokens() {
+        return currentKeyword
+            .split(/[\s\u3000,\uFF0C\u3001]+/)
+            .filter(function (t) { return t.length > 0; })
+            .map(pkNormalize);
+    }
+
+    function matchesKeyword(product) {
+        var toks = pkTokens();
+        if (!toks.length) return true;
+        var name = pkNormalize(product.product);
+        return toks.every(function (t) { return name.indexOf(t) !== -1; });
+    }
+
+    function matchedCount(store) {
+        var n = 0;
+        store.products.forEach(function (p) { if (matchesKeyword(p)) n++; });
+        return n;
+    }
+
+    function $id(id) { return document.getElementById(id); }
+
+    function collectStores() {
+        var result = [];
+
+        document.querySelectorAll("#page-draws .draw-store").forEach(function (storeEl) {
+            var city = storeEl.getAttribute("data-draw-city") || "未分類";
+            var nameEl = storeEl.querySelector(".draw-store-name");
+            var name = nameEl ? nameEl.textContent.trim() : "";
+            var products = [];
+
+            storeEl.querySelectorAll(".draw-item").forEach(function (itemEl) {
+                var productEl = itemEl.querySelector(".draw-product");
+                var linkEl = itemEl.querySelector(".draw-link");
+                if (!productEl || !linkEl || !linkEl.href) return;
+
+                products.push({
+                    product: productEl.textContent.trim(),
+                    url: linkEl.href,
+                    element: itemEl,
+                    link: linkEl
+                });
+            });
+
+            if (name && products.length) {
+                result.push({
+                    city: city,
+                    name: name,
+                    products: products,
+                    element: storeEl
+                });
+            }
+        });
+
+        return result;
+    }
+
+    function readJson(key) {
+        try { return JSON.parse(localStorage.getItem(key) || "{}"); }
+        catch (e) { return {}; }
+    }
+
+    function writeJson(key, value) {
+        try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) {}
+    }
+
+    function drawnMap() {
+        return readJson(DRAWN_KEY);
+    }
+
+    function markDrawn(product) {
+        var map = drawnMap();
+        map[product.url] = true;
+        writeJson(DRAWN_KEY, map);
+
+        if (product.link) {
+            product.link.classList.add("clicked");
+        }
+        product.element.classList.add("quick-drawn");
+    }
+
+    function isDrawn(product) {
+        return !!drawnMap()[product.url];
+    }
+
+    function syncDrawnRows() {
+        var map = drawnMap();
+
+        stores.forEach(function (store) {
+            store.products.forEach(function (product) {
+                if (map[product.url]) {
+                    product.element.classList.add("quick-drawn");
+                    product.link.classList.add("clicked");
+                } else {
+                    product.element.classList.remove("quick-drawn");
+                }
+            });
+        });
+    }
+
+    // 支援商品名稱內的：
+    // （8/29 11:00才開始）
+    // （8/29 11:00開始）
+    // (8/29 11:00才開始)
+    function getProductStartTime(productText) {
+        var match = productText.match(
+            /[（(]\s*(\d{1,2})\s*\/\s*(\d{1,2})\s+([01]?\d|2[0-3]):([0-5]\d)\s*(?:才)?開始\s*[）)]/
+        );
+
+        if (!match) return null;
+
+        var now = new Date();
+        var year = now.getFullYear();
+        var month = parseInt(match[1], 10);
+        var day = parseInt(match[2], 10);
+        var hour = parseInt(match[3], 10);
+        var minute = parseInt(match[4], 10);
+
+        var start = new Date(year, month - 1, day, hour, minute, 0, 0);
+
+        // 跨年情況：例如目前 12 月、文字寫 1/2。
+        if (start.getTime() < now.getTime() && month < (now.getMonth() + 1) - 6) {
+            start.setFullYear(year + 1);
+        }
+
+        return start;
+    }
+
+    function hasStarted(product) {
+        var start = getProductStartTime(product.product);
+        return !start || new Date() >= start;
+    }
+
+    // 讓一般抽獎列表中的指定時間商品即時切換。
+    // 例如「（8/29 10:00才開始）」：
+    // 10:00 前顯示灰色「尚未開始」，10:00 到後自動變成綠色「抽獎」。
+    function syncTimedDrawLinks() {
+        var now = new Date();
+
+        document.querySelectorAll("#page-draws .draw-item").forEach(function (itemEl) {
+            var productEl = itemEl.querySelector(".draw-product");
+            var linkEl = itemEl.querySelector(".draw-link");
+            if (!productEl || !linkEl) return;
+
+            var start = getProductStartTime(productEl.textContent.trim());
+
+            if (!start) {
+                linkEl.classList.remove("not-started");
+                if (linkEl.textContent.trim() === "尚未開始") {
+                    linkEl.textContent = "抽獎";
+                }
+                return;
+            }
+
+            // 已抽的狀態不被時間同步覆蓋。
+            if (itemEl.classList.contains("quick-drawn") ||
+                linkEl.classList.contains("clicked")) {
+                linkEl.classList.remove("not-started");
+                return;
+            }
+
+            if (now >= start) {
+                linkEl.classList.remove("not-started");
+                linkEl.textContent = "抽獎";
+                linkEl.removeAttribute("aria-disabled");
+                linkEl.removeAttribute("tabindex");
+                linkEl.title = "";
+            } else {
+                linkEl.classList.add("not-started");
+                linkEl.textContent = "尚未開始";
+                linkEl.setAttribute("aria-disabled", "true");
+                linkEl.setAttribute("tabindex", "-1");
+                linkEl.title =
+                    "尚未到開始時間：" +
+                    (start.getMonth() + 1) + "/" +
+                    start.getDate() + " " +
+                    String(start.getHours()).padStart(2, "0") + ":" +
+                    String(start.getMinutes()).padStart(2, "0");
+            }
+        });
+    }
+
+    function startTimedDrawWatcher() {
+        syncTimedDrawLinks();
+        setInterval(function () {
+            syncTimedDrawLinks();
+            if (typeof render === "function") {
+                render();
+            }
+        }, 1000);
+    }
+
+
+    function filteredStores() {
+        var list = (currentCity === "all")
+            ? stores
+            : stores.filter(function (store) { return store.city === currentCity; });
+
+        if (!pkTokens().length) return list;
+
+        // 有關鍵字時，只留下「還有符合品項」的門市。
+        return list.filter(function (store) {
+            return store.products.some(matchesKeyword);
+        });
+    }
+
+    // 從目前縣市中，找「尚未抽 + 已經開始」的第一個商品。
+    // 因為未開始的商品不會被寫進已抽紀錄，
+    // 所以明天時間到了之後重新整理，就會自動重新出現在連續抽選流程中。
+    function findNextItem() {
+        var list = filteredStores();
+
+        for (var s = 0; s < list.length; s++) {
+            var store = list[s];
+
+            for (var p = 0; p < store.products.length; p++) {
+                var product = store.products[p];
+
+                if (isDrawn(product)) continue;
+                if (!hasStarted(product)) continue;
+                if (!matchesKeyword(product)) continue;
+
+                return {
+                    store: store,
+                    product: product,
+                    storeIndex: s,
+                    productIndex: p
+                };
+            }
+        }
+
+        return null;
+    }
+
+    function render() {
+        var progress = $id("continuousDrawProgress");
+        var storeEl = $id("continuousDrawStore");
+        var productEl = $id("continuousDrawProduct");
+        var open = $id("continuousDrawOpen");
+        var next = $id("continuousDrawNext");
+
+        if (!progress || !storeEl || !productEl || !open || !next) return;
+
+        var list = filteredStores();
+        var candidate = findNextItem();
+        currentItem = candidate;
+
+        if (!list.length) {
+            progress.textContent = pkTokens().length
+                ? "目前篩選條件下沒有可抽的品項"
+                : "目前沒有可用的抽選資料";
+            storeEl.textContent = "";
+            productEl.textContent = "";
+            open.disabled = true;
+            next.disabled = true;
+            return;
+        }
+
+        if (!candidate) {
+            progress.textContent = pkTokens().length
+                ? "「" + currentKeyword + "」已經都抽完了"
+                : "目前沒有已開始且尚未抽的抽選";
+            storeEl.textContent = "";
+            productEl.textContent = "之後開始的項目會在開始時間到達後自動加入";
+            open.disabled = true;
+            next.disabled = true;
+            return;
+        }
+
+        progress.textContent =
+            "第 " + (candidate.storeIndex + 1) + " / " + list.length + " 家";
+
+        storeEl.textContent =
+            candidate.store.name + "　（" +
+            (pkTokens().length
+                ? matchedCount(candidate.store) + " 個符合品項"
+                : candidate.store.products.length + " 個抽選") + "）";
+
+        productEl.textContent = candidate.product.product;
+
+        open.disabled = false;
+        next.disabled = false;
+        open.setAttribute("data-url", candidate.product.url);
+    }
+
+    function setCityFromTopFilter(region) {
+        currentCity = region || "all";
+        render();
+    }
+
+    function openCurrent() {
+        if (!currentItem || !currentItem.product) return;
+
+        if (!hasStarted(currentItem.product)) {
+            render();
+            return;
+        }
+
+        window.open(currentItem.product.url, "_blank");
+    }
+
+    function completeAndOpenNext() {
+        if (!currentItem || !currentItem.product) {
+            render();
+            return;
+        }
+
+        // 再判斷一次，避免網頁開著期間剛好跨過開始時間。
+        if (!hasStarted(currentItem.product)) {
+            render();
+            return;
+        }
+
+        markDrawn(currentItem.product);
+
+        var nextItem = findNextItem();
+        currentItem = nextItem;
+        render();
+
+        if (nextItem && nextItem.product) {
+            // 使用者點擊事件內直接開下一個。
+            window.open(nextItem.product.url, "_blank");
+        }
+    }
+
+    function hookTopCityButtons() {
+        var oldFilter = window.filterDrawRegion;
+
+        window.filterDrawRegion = function (region, btnElement) {
+            if (typeof oldFilter === "function") {
+                oldFilter(region, btnElement);
+            }
+            setCityFromTopFilter(region);
+        };
+    }
+
+    function init() {
+        stores = collectStores();
+        currentCity = "all";
+
+        migrateLegacyDrawnRecords();
+        syncDrawnRows();
+        render();
+        hookTopCityButtons();
+
+        $id("continuousDrawOpen").onclick = openCurrent;
+        $id("continuousDrawNext").onclick = completeAndOpenNext;
+        startTimedDrawWatcher();
+    }
+
+    // 供上方查詢欄呈用：把關鍵字也套進連續抽選流程。
+    window.funboxSetDrawKeyword = function (keyword) {
+        currentKeyword = keyword || "";
+        render();
+    };
+
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", init);
+    } else {
+        init();
+    }
+})();
 </script>
-</body>
-</html>
+
+
+<script>
+/* ============================================================
+   品項模糊查詢（與縣市篩選、連續抽選模式連動）
+   ============================================================ */
+(function () {
+    "use strict";
+
+    var KEY = "funbox_draw_keyword";
+    var COMMON = ["BX-00", "UX-20", "UX-21", "UX-19", "UX-15"];
+
+    var keyword = "";
+    var region = "all";
+    var timer = null;
+
+    var input   = document.getElementById("drawSearchInput");
+    var clearBt = document.getElementById("drawSearchClear");
+    var chipBox = document.getElementById("drawSearchChips");
+    var resultEl= document.getElementById("drawSearchResult");
+    var noResult= document.getElementById("drawNoResult");
+
+    /* 模糊比對：忽略大小寫、空白、連字號。
+       所以 "ux20"、"UX-20"、"ux 20" 都能比到 "UX-20 榮耀武神"。
+       多個關鍵字用空白隔開 = 要全部都符合（AND）。 */
+    function normalize(text) {
+        return (text || "")
+            .toLowerCase()
+            .replace(/[\s\u3000\-_\uFF0D\u2013\u2014\u30FB\u00B7]/g, "");
+    }
+
+    function tokens() {
+        return keyword
+            .split(/[\s\u3000,\uFF0C\u3001]+/)
+            .filter(function (t) { return t.length > 0; })
+            .map(normalize);
+    }
+
+    function matches(text, toks) {
+        if (!toks.length) return true;
+        var n = normalize(text);
+        return toks.every(function (t) { return n.indexOf(t) !== -1; });
+    }
+
+    /* 同時套用「縣市」+「關鍵字」兩層篩選 */
+    function apply() {
+        var toks = tokens();
+        var itemCount = 0;
+        var storeCount = 0;
+
+        document.querySelectorAll("#page-draws .draw-city-group").forEach(function (group) {
+            var city = group.getAttribute("data-draw-city-group");
+            var regionOk = (region === "all" || city === region);
+            var visibleStores = 0;
+            var groupItems = 0;
+
+            group.querySelectorAll(".draw-store").forEach(function (store) {
+                var visibleItems = 0;
+
+                store.querySelectorAll(".draw-item").forEach(function (item) {
+                    var productEl = item.querySelector(".draw-product");
+                    var name = productEl ? productEl.textContent : "";
+                    var ok = matches(name, toks);
+                    item.style.display = ok ? "" : "none";
+                    if (ok) visibleItems++;
+                });
+
+                store.style.display = visibleItems ? "" : "none";
+                if (visibleItems) {
+                    visibleStores++;
+                    groupItems += visibleItems;
+                }
+            });
+
+            group.style.display = (regionOk && visibleStores) ? "" : "none";
+
+            if (regionOk) {
+                storeCount += visibleStores;
+                itemCount += groupItems;
+            }
+        });
+
+        renderSummary(itemCount, storeCount);
+        syncChips();
+
+        if (typeof window.funboxSetDrawKeyword === "function") {
+            window.funboxSetDrawKeyword(keyword);
+        }
+
+        try { localStorage.setItem(KEY, keyword); } catch (e) {}
+    }
+
+    function renderSummary(itemCount, storeCount) {
+        if (!resultEl) return;
+
+        if (!tokens().length) {
+            resultEl.className = "pk-search-result";
+            resultEl.innerHTML = "目前顯示全部品項（共 <b>" +
+                itemCount + "</b> 個，" + storeCount + " 家門市）";
+        } else if (itemCount === 0) {
+            resultEl.className = "pk-search-result empty";
+            resultEl.textContent = "找不到「" + keyword + "」的品項";
+        } else {
+            resultEl.className = "pk-search-result";
+            resultEl.innerHTML = "「" + escapeHtml(keyword) + "」找到 <b>" +
+                itemCount + "</b> 個品項，分布在 <b>" +
+                storeCount + "</b> 家門市";
+        }
+
+        if (noResult) {
+            noResult.classList.toggle("show", itemCount === 0);
+        }
+    }
+
+    function escapeHtml(s) {
+        return String(s).replace(/[&<>"']/g, function (c) {
+            return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+        });
+    }
+
+    function syncChips() {
+        if (!chipBox) return;
+        var current = keyword.trim().toLowerCase();
+        chipBox.querySelectorAll(".pk-chip").forEach(function (chip) {
+            var kw = (chip.getAttribute("data-kw") || "").trim().toLowerCase();
+            chip.classList.toggle("active", kw === current);
+        });
+    }
+
+    function setKeyword(value, syncInput) {
+        keyword = (value || "").trim();
+        if (syncInput && input) input.value = keyword;
+        apply();
+    }
+
+    /* ---------- 事件 ---------- */
+    if (input) {
+        input.addEventListener("input", function () {
+            clearTimeout(timer);
+            timer = setTimeout(function () { setKeyword(input.value, false); }, 120);
+        });
+        input.addEventListener("search", function () { setKeyword(input.value, false); });
+        input.addEventListener("keydown", function (e) {
+            if (e.key === "Escape") setKeyword("", true);
+        });
+    }
+
+    if (clearBt) {
+        clearBt.addEventListener("click", function () {
+            setKeyword("", true);
+            if (input) input.focus();
+        });
+    }
+
+    if (chipBox) {
+        chipBox.addEventListener("click", function (e) {
+            var chip = e.target.closest(".pk-chip");
+            if (!chip) return;
+            var kw = chip.getAttribute("data-kw") || "";
+            // 再按一次已選取的快捷鍵 = 取消篩選
+            if (kw && kw.trim().toLowerCase() === keyword.trim().toLowerCase()) kw = "";
+            setKeyword(kw, true);
+        });
+    }
+
+    /* 包一層 filterDrawRegion，讓縣市切換後重新套用關鍵字 */
+    var prevFilter = window.filterDrawRegion;
+    window.filterDrawRegion = function (r, btnElement) {
+        if (typeof prevFilter === "function") prevFilter(r, btnElement);
+        region = r || "all";
+        apply();
+    };
+
+    /* ---------- 初始化 ---------- */
+    function boot() {
+        try { region = localStorage.getItem("funbox_selected_draw_region") || "all"; } catch (e) {}
+        try { keyword = localStorage.getItem(KEY) || ""; } catch (e) {}
+        if (input) input.value = keyword;
+        apply();
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", boot);
+    } else {
+        boot();
+    }
+
+    // 防呆：原本的 window.onload 會再呼叫一次 filterDrawRegion，這裡補一次。
+    window.addEventListener("load", function () { setTimeout(apply, 0); });
+
+    // 便於日後調整快捷鍵清單
+    window.FUNBOX_COMMON_ITEMS = COMMON;
+})();
+</script>
+<div id="inspect-element-top-layer" popover="auto" data-inspect-element="inspectElement" style="pointer-events: none; border: unset; padding: 0px;"></div></body></html>
